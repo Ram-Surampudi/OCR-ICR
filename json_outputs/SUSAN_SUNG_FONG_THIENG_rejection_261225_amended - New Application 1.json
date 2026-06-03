@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "SUSAN SUNG FONG THIENG",
+        "Salutation": "Mrs",
+        "NRIC No. (Malaysia)": "691205125030",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "",
+        "Date of Birth": "05/12/1969",
+        "Gender": "Female",
+        "Place of Birth": "SABAH",
+        "Age": "56",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "TAI NYUK FOON",
+        "Source Of Fund": "Personal savings",
+        "Source Of Wealth": "Savings from past employment or Business",
+        "Are you residing outside Malaysia": "No",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Unemployed",
+        "Occupation": "HOUSE WIFE",
+        "Name of Employer/Business": "",
+        "Office of Employer/Business": "",
+        "Nature of Business": "",
+        "Household Income": ""
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "NO 37 JALAN DENAI SELATAN 5 SOUTHLAKE DESA PARKCITY",
+        "Postcode": "52200",
+        "City": "KUALA LUMPUR",
+        "State": "",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0112393003",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "susansung37@gmail.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection option",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 0,
+            "AIA PAM - MODERATE FUND": 1500,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 1500
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "MAYBANK",
+            "Ref No.": "8219964964",
+            "Amount(RM)": 3000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "SUSAN SUNG FONG THIENG",
+        "Date(DD/MM/YYYY)": "25/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "JENNIFER SUNG FUNG MING",
+            "FIMM Consultant Code": "F02005009",
+            "Life Planner Code": "7395",
+            "Contact No": "0193806016"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "SUSAN SUNG FONG THIENG",
+        "NRIC NO / Passport No": "691205125030",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "55 to 54",
+            "My household Income": "RM50,001 - RM100,000",
+            "I am a client who is": "Aggressive – Able to tolerate high risk",
+            "I have investment in": "Dividend stocks/funds",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": true,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": false,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "JENNIFER SUNG FUNG MING",
+            "Consultant's Code": "F02005009",
+            "Date": "25/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "8219964964",
+        "Beneficiary name": "APAM SDN BHD",
+        "Beneficiary Account Number": "0018440000",
+        "Receiving Bank": "DEUTSCHE BANK (MSIA) BERHAD",
+        "Receipt Reference": "691205125030",
+        "Payment Details": "Susan Sung Fong Thieng",
+        "Amount": "RM3,000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "SUSAN SUNG FONG THIENG",
+        "NRIC No": "691205125030",
+        "Address": "NO 37 JALAN DENAI SELATAN 6 SOUTHLAKE DESA PARKCITY 52200 KUALA LUMPUR W.PERSEKUTUAN KUALA LUMPUR",
+        "Citizenship": "WARGANEGARA",
+        "Gender": "PEREMPUAN"
+    }
+}

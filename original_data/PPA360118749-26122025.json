@@ -1,0 +1,266 @@
+{
+  "Form Type" : "ACCOUNT OPENING FORM",
+  "PPA ACCOUNT NO" : "PPA360118749",
+  "PPA Member" : "Existing",
+  "Channel" : "PRS Consultant(Provider)",
+  "Master A/C No" : "5042892411",
+  "PARTICULARS OF APPLICANT" : {
+    "Full Name": "LEE LI KUO",
+    "Salutation": "Mr",
+    "NRIC No. (Malaysia)": "",
+    "Passport No. (Foreigner)": "360118749",
+    "Country Of Issue": "TAIWAN",
+    "Date of Birth": "11/03/1977",
+    "Gender": "Male",
+    "Place of Birth": "TAIWAN",
+    "Age": "48",
+    "Marital": "Married",
+    "Race": "Chinese",
+    "Nationality": "Non-Malaysian",
+    "Mother's Maiden Name": "OIANG YU YING",
+    "Source Of Fund": "Salary / Business Income",
+    "Source Of Wealth": "Salary or commission from current and / or past employment",
+    "Are you residing outside Malaysia": "No",
+    "If yes, what reason(s) have provided for investing in Malaysia": "For Personal Tax Relief",
+    "Employment Status": "Self-employed",
+    "Occupation": "DIRECTOR",
+    "Name of Employer/Business": "TOG LIN WOOD (N) SDN. BHD.",
+    "Office of Employer/Business": "In Malaysia",
+    "Nature of Business": "Industrial, Production & Plantation",
+    "Household Income": "RM8,001 - RM15,000"
+  },
+
+  "Correspondence Address and Contact Detalis" : {
+    "Correspondence Address": "NO. 78, JALAN MERAK TAMAN SRI JERAM 2 JALAN BAKRI",
+    "Postcode": "84000",
+    "City": "MUAR",
+    "State": "JOHOR",
+    "Country": "MALAYSIA",
+    "Tel": {
+      "Mobile": "0124726288",
+      "Home": "",
+      "Office": ""
+    },
+    "Email Address": "tonglinwoodl@gmail.com"
+  },
+
+  "Current Residence Address": {
+    "Residence Address" : "",
+    "Postcode" : "",
+    "City" : "",
+    "State" : "",
+    "Country" : ""
+  },
+
+  "Contribution Details" : {
+    "Transaction Type" : "Top-up",
+    "Contribution Type" : "Individual",
+    "Fund Allocation" : "Self-section option as follows",
+    "Fund Name - Amount" : {
+      "AIA PAM - GROWTH FUND" : 0,
+      "AIA PAM - MODERATE FUND" : 0,
+      "AIA PAM - CONSERVATIVE FUND" : 0,
+      "AIA PAM - ISLAMIC MODERATE FUND" : 0,
+      "AIA PAM - GLOBAL ISLAMIC GROWTH FUND" : 500,
+      "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND" : 500,
+      "AIA PAM - DIVIDEND INCOME FUND" : 2000
+    }
+  },
+
+  "Payment Mode / Method" : {
+    "Cheque / Bank Draft" : {
+      "Payer Bank" : "",
+      "Cheque No." : "",
+      "Amount(RM)" : ""
+    },
+    "Telegraphic / Internet Banking Transfer" : {
+      "Payer Bank" : "HONG LEONG BANK",
+      "Ref No." : "20251225HLBBMYKL010ORB44744876",
+      "Amount(RM)" : 3000
+    },
+    "Direct Debit" : {
+      "Direct Debit" : "",
+      "Deduction Date" : "",
+      "Payer Bank" : "",
+      "Account No" : "",
+      "Amount(RM)" : ""
+    },
+    "Transfer in Form" : {
+      "Provider's Name": "",
+      "Amount (RM) " : ""
+    }
+  },
+
+  "PRS Customer DUE DILIGENCE" : {
+    "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?" : "No",
+    "Payor / Contributor Details" : {
+      "Name of Payor" : "WAI PEI LEE",
+      "NRIC / Passport Number" : "761219-02-5250",
+      "Date of Birth" : "19/12/1976",
+      "Gender" : "Female",
+      "Nationality" : "Malaysian",
+      "Occupation" : "ADMIN DIRECTOR",
+      "Contact No" : "012-4726288",
+      "E-mail Address" : "tonglinwoodl@gmail.com",
+      "Payor / Contributor Correspondence Address" : "NO. 78, JALAN MERAK TAMAN SRI JERAM 2, 8400 JALAN BAKRI",
+      "Relationship with Payor" : "Spouse",
+      "Source of Fund" : "Salary / Business Income",
+      "Source of Wealth" : "Salary or commission from current and / or past employment",
+      "I, being the unit holder, hereby confirm that" : true,
+      "Applicable for FOREIGN NATION ONLY" : {
+        "Residing outside Malaysia" : "no",
+        "If yes, what reason(s) has / have been provided for investing in Malaysia" : "For Personal Tax Relief"
+      }
+    }
+  },
+
+  "Foreign Account Tax Compliance ACT Declaration" : {
+    "US Person Declaration" : {
+      "Are you a US Citizen": "No",
+      "Did you hold a US Permanent Resident Card (Green Card)": "No",
+      "Are you a US Resident": "No",
+      "US Person" : false,
+      "Non Us Person" : true
+    },
+    "US Person Change of Circumstances" : {
+      "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax" : true
+    },
+    "FATCA Data Privacy Waiver" : {
+      "APAM and its affiliates" : true
+    }
+  },
+
+  "Common Reporting Standards - SELF Certification FORM" : {
+    "Do you have any tax residency in country(ies) other than Malaysia" : "No"
+  },
+
+  "Declaration and Signature" : {
+    "Name (as per NRIC / Passport)" : "LEE LI KUO",
+    "Date(DD/MM/YYYY)" : "25/12/2025",
+
+    "PRS CONSULTANT USE" : {
+      "Counsultant's Name" : "TAN LEE HONG",
+      "FIMM Consultant Code" : "F02028974",
+      "Life Planner Code" : "A7379",
+      "Contact No" : "0176777556"
+    },
+    "For Office Use" : {
+      "Date & Time Recieved": "",
+      "Verified by & Date" : ""
+    }
+  },
+  "PRS Client Consultant FORM" : {
+    "Full Name" : "LEE LI KUO",
+    "NRIC NO / Passport No" : "360118749",
+    "Vulnerable Client Assessment" : {
+      "Disclosure by Client": "None of the above",
+      "Assessment by PRS Consultant" : "Non-Vulnerable Client"
+    },
+    "For Vulnerable Client Only" : {
+      "I hereby Confirm that the information provided by me in this form is true and correct" : false,
+      "I will bring a companion with me for my vulnerability assessment purposes" : false
+    },
+    "Understanding Your Needs And Risk Profile" : {
+      "My age is" : "45 to 54",
+      "My household Income" : "RM200,001 - RM300,000",
+      "I am a client who is" : "Aggressive - Able to tolerate high risk",
+      "I have investment in" : "Growth stocks/funds",
+      "My Investment objective is to achieve" : "Capital Growth",
+      "My Investment duration period is" : "More than 10 years",
+      "Risk Tpye" : "Aggressive",
+      "Risk Scoring" : "22 and above"
+    },
+    "Acknowledgment for Client Only" : {
+      "I have decided to invest in fund(s) that align with my risk scoring recommendation" : false,
+      "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation" : true,
+      "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'" : false
+    },
+    "Acknowledgment for PRS Consultant Only" : {
+      "I declare that I have assessed the client's vulnerability and risk profile." : true
+    },
+    "PRS Consultant's Signature" : {
+      "Consultant's Name" : "TAN LEE HONG",
+      "Consultant's Code" : "A7379",
+      "Date" : "25/12/2025"
+    }
+  },
+
+  "Payment Reciept" : {
+    "Reference ID" : "20251225HLBBMYKL010ORB44744876",
+    "Beneficiary name" : "APAM SDN BHD",
+    "Beneficiary Account Number" : "0018 4400 00",
+    "Receiving Bank" : "DEUTSCHE BANK (MSIA) BERHAD",
+    "Receipt Reference" : "360118749 LEE LI KUO",
+    "Payment Details" : "PRS",
+    "Amount": "RM 3,000.00"
+  },
+
+  "NOMINATION FORM" : {
+    "Member Information" : {
+      "Name" : "",
+      "PPA Account No" : "",
+      "Mobile No" : "",
+      "Email-Address" : ""
+    },
+    "Information of Nomination" : {
+      "NRIC NO" : "",
+      "Information of Nominee" : {
+        "Name": "",
+        "NRIC No" : ""
+      },
+      "Contact Details" : {
+        "Mobile No" : "",
+        "Email": ""
+      },
+      "Percent" : 0
+    },
+    "Declaration" : {
+      "Signature of the PRS Member" : "",
+      "Date" : "25/03/2026"
+    },
+    "Witness Attestation" : {
+      "Full Name" : "",
+      "Date" : "",
+      "Mobile No" : "",
+      "NRIC" : "",
+      "Full Address" : ""
+    },
+    "For PRS Consultant Use": {
+      "Submission By" : "PRS Consultant",
+      "Consultant Code" : "",
+      "Consultant Name" : "",
+      "Consultant NRIC" : "",
+      "Consultant H/P No" : "",
+      "Branch Name & Code" : "",
+      "Date" : ""
+    },
+    "For PRS Provider Use" : {
+      "Recieved From" : "",
+      "Checked by" : {
+        "Staff Name" : "",
+        "PRS Provider" : "",
+        "Signature" : "",
+        "Date" : "",
+        "Branch Name" : "",
+        "Checklist" : ""
+      }
+    },
+    "For PPA use Only" : {
+      "Recieved From" : "",
+      "Status" : "",
+      "Check & Processed By" : {
+        "Staff name" : "",
+        "Date" : "",
+        "Time" : ""
+      }
+    }
+  },
+
+  "Government Identity Proof" : {
+    "Name" : "LEE LI KUO",
+    "NRIC No" : "360118749",
+    "Address" : "NO. 78, JALAN MERAK TAMAN SRI JERAM 2 JALAN BAKRI",
+    "Citizenship" : "TAIWAN",
+    "Gender" : "Male"
+  }
+}

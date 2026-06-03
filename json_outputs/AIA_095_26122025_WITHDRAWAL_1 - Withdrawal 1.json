@@ -1,0 +1,105 @@
+{
+  "Name": "TAN SENG GUAN",
+  "PPA No": "6512705103",
+  "Master Acc No": "",
+  "NRIC No": "651127-01-5103",
+  "Passport": "",
+  "Country of Issue": "",
+  "H/P No": "019-7560222",
+  "Office/Home No": "",
+  "Income Tax No": "IG424188020",
+  "Email Address": "tansengguan@gmail.com",
+  "Agent Name": "TAN WAN HWA",
+  "Agent Code": "37994",
+  "Agent Contact No": "016-7134143",
+  "I would like to withdraw my contribution on the following basis": [
+    "Exercise my rights for Cooling-Off (A request for a refund of my investment)",
+    "Pre-Retirement withdrawal from Account B, subject to 8% penalty deduction payable to the Inland Revenue Board",
+    "Retirement withdrawal - upon reaching the retirement age of 55",
+    "Permanent Departure from Malaysia",
+    "Death of the unit holder (to be submitted by the beneficiary - Refer to the details on the reverse page)",
+    "Convert all my contributions in the Fund’s into Fixed Annual amount of RM ______ per annum / RM ______ per month (Refer **NOTE)"
+  ],
+  "Selected withdrawal basis": [
+    "Retirement withdrawal - upon reaching the retirement age of 55"
+  ],
+  "Please state purpose of withdrawal if the withdrawal amount equal or exceeding RM200,000 or 200,000 units": [
+    "Purchase of other assets / Investments",
+    "Repayment of Loans",
+    "Living Expenses / Education / Travel / Medical",
+    "Retirement",
+    "Others"
+  ],
+  "Selected purpose of withdrawal": [
+    "Retirement"
+  ],
+  "AIA PAM - Growth Fund": {
+    "Instruction": "",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM - Moderate Fund": {
+    "Instruction": "Full",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM - Conservative Fund": {
+    "Instruction": "Full",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM - Islamic Moderate Fund": {
+    "Instruction": "Full",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM - Global Islamic Growth Fund": {
+    "Instruction": "Full",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM- Dynamic Asia Ex-Japan Fund": {
+    "Instruction": "Full",
+    "RM": "",
+    "Units": ""
+  },
+  "AIA PAM - Dividend Income Fund": {
+    "Instruction": "Partial",
+    "RM": "2101.99",
+    "Units": ""
+  },
+  "TOTAL": "",
+  "Bank": "Maybank",
+  "ACCOUNT NO": "1012 8007 8438",
+  "Declaration": {
+    "Signature of Applicant": "X",
+    "Name": "TAN SENG GUAN",
+    "NRIC/Passport": "651127-01-5103",
+    "Date": "24/12/2025"
+  },
+  "Beneficiary (for death withdrawal)": {
+    "Name of beneficiary": "",
+    "NRIC/Passport": "",
+    "Contact No": "",
+    "Date": ""
+  },
+  "CHECKLIST FOR WITHDRAWAL": {
+    "1 CHECK AVAILABILITY PPA ACCOUNT": [
+      "1.1 CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+      "1.2 CHECK SERVICE PROVIDER’S PORTAL FOR DETAILS OF CONTRIBUTION"
+    ],
+    "2 AIA WITHDRAWAL FORM": [
+      "2.1 CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+      "2.2 CUSTOMER FILL UP THE PPA ACCOUNT NUMBER IF THERE IS ONE",
+      "2.3 COOLING OFF IS NOT ALLOWED IF THE APPLICANT IS A STAFF OF A PRS PROVIDER",
+      "2.4 STAFF FILL UP THE BRANCH REF NUMBER IN THE FORM"
+    ],
+    "3 CUSTOMER’S DETAILS (KNOW OUR CUSTOMER)": [
+      "3.1 CHECK CUSTOMER’S IDENTITY AND MAKE COPY OF HIS IDENTITY CARD",
+      "3.2 INFORM THE PRS CONSULTANT BY GIVING A COPY OF THE ACKNOWLEDGEMENT FORM, IF THE CUSTOMER WALKED IN DIRECTLY"
+    ],
+    "4 ACKNOWLEDGEMENT": [
+      "4.1 ACKNOWLEDGE RECEIPT ON THE WITHDRAWAL FORM"
+    ]
+  }
+}

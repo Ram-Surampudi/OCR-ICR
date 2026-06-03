@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA891120085873",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "TAN KAH MENG",
+        "Salutation": "Mr",
+        "NRIC No. (Malaysia)": "891120-08-5873",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "MALAYSIA",
+        "Date of Birth": "20/11/1989",
+        "Gender": "Male",
+        "Place of Birth": "IPOH",
+        "Age": "36",
+        "Marital": "Single",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "MOU LAI LENG",
+        "Source Of Fund": "Salary / Business income",
+        "Source Of Wealth": "Salary or commission from current and/or past employment",
+        "Are you residing outside Malaysia": "",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Employed",
+        "Occupation": "ENTERPRISE ARCHITECT",
+        "Name of Employer/Business": "AVERSIS",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Professional Service Provider",
+        "Household Income": "RM8,001-RM15,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "31 JALAN PENGKALAN UTAMA 4, TAMAN PENGKALAN UTAMA",
+        "Postcode": "31650",
+        "City": "IPOH",
+        "State": "PERAK",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0165575873",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "garytkm4@yahoo.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 1000,
+            "AIA PAM - MODERATE FUND": 1000,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 1000
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "MAYBANK",
+            "Ref No.": "977562446M",
+            "Amount(RM)": 3000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "TAN KAH MENG",
+        "Date(DD/MM/YYYY)": "24/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "LIM SIEW YEE",
+            "FIMM Consultant Code": "F02034938",
+            "Life Planner Code": "1764",
+            "Contact No": "016-5962679"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "TAN KAH MENG",
+        "NRIC NO / Passport No": "891120-08-5873",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "Below 45",
+            "My household Income": "RM8,001 - RM15,000",
+            "I am a client who is": "Aggressive – Able to tolerate high risk",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": true,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": false,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "LIM SIEW YEE",
+            "Consultant's Code": "F02034938",
+            "Date": "24/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "977562446M",
+        "Beneficiary name": "APAM SDN BHD",
+        "Beneficiary Account Number": "0018 4400 00",
+        "Receiving Bank": "DEUTSCHE BANK (MSIA) BERHAD",
+        "Receipt Reference": "891120085873",
+        "Payment Details": "DuitNow Transfer",
+        "Amount": "RM 3,000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "TAN KAH MENG",
+        "NRIC No": "891120-08-5873",
+        "Address": "NO 6 JALAN PENGKALAN BARAT 34, TAMAN PENGKALAN JAYA, 31650 IPOH, PERAK",
+        "Citizenship": "WARGANEGARA",
+        "Gender": "LELAKI"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "Name": "MOHD HAFIZA BIN ISMAIL",
+    "PPA No": "",
+    "Master Acc No": "",
+    "NRIC No": "710324-06-5385",
+    "Passport": "",
+    "Country of Issue": "",
+    "H/P No": "013-4211535",
+    "Office/Home No": "",
+    "Income Tax No": "",
+    "Email Address": "hafiza.binismail60@gmail.com",
+    "Agent Name": "",
+    "Agent Contact No": "",
+    "I would like to withdraw my contribution on the following basis": [
+        "Permanent departure from Malaysia"
+    ],
+    "Please state purpose of withdrawal if the withdrawal amount equal or exceeding RM200,000 or 200,000 units": "",
+    "AIA PAM - Growth Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": ""
+    },
+    "AIA PAM - Moderate Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": ""
+    },
+    "AIA PAM - Conservative Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": ""
+    },
+    "AIA PAM - Islamic Moderate Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": "Partial"
+    },
+    "AIA PAM - Global Islamic Growth Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": "Partial"
+    },
+    "AIA PAM- Dynamic Asia Ex-Japan Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": ""
+    },
+    "AIA PAM - Dividend Income Fund": {
+        "RM": "",
+        "Units": "",
+        "Instruction": ""
+    },
+    "TOTAL": "",
+    "Bank": "MAYBANK (MBB)",
+    "ACCOUNT NO": "1133160160833",
+    "Applicant Declaration": {
+        "Signature of applicant": "Present",
+        "Name": "MOHD HAFIZA BIN ISMAIL",
+        "NRIC/Passport": "710324-06-5385",
+        "Date": "13/6/26"
+    },
+    "Beneficiary Section (for death withdrawal only)": {
+        "Name of beneficiary": "",
+        "NRIC/Passport": "",
+        "Contact No": "",
+        "Date": "",
+        "Signature of beneficiary": ""
+    },
+    "CHECKLIST FOR WITHDRAWAL": {
+        "1 CHECK AVAILABILITY PPA ACCOUNT": {
+            "1.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+            "1.2": "CHECK SERVICE PROVIDER'S PORTAL FOR DETAILS OF CONTRIBUTION"
+        },
+        "2 A WITHDRAWAL FORM": {
+            "2.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+            "2.2": "CUSTOMER FILL UP THE PPA ACCOUNT NUMBER IF THERE IS ONE",
+            "2.3": "COOLING OFF IS NOT ALLOWED IF THE APPLICANT IS A STAFF OF A PRS PROVIDER",
+            "2.4": "STAFF FILL UP THE BRANCH REF NUMBER IN THE FORM"
+        },
+        "3 CUSTOMER'S DETAILS (KNOW YOUR CUSTOMER)": {
+            "3.1": "CHECK CUSTOMER'S IDENTITY AND MAKE COPY OF HIS IDENTITY CARD",
+            "3.2": "INFORM THE PRS CONSULTANT BY GIVING A COPY OF THE ACKNOWLEDGEMENT FORM, IF THE CUSTOMER WALKED IN DIRECTLY"
+        },
+        "4 ACKNOWLEDGEMENT": {
+            "4.1": "ACKNOWLEDGE RECEIPT IN THE WITHDRAWAL FORM"
+        }
+    }
+}

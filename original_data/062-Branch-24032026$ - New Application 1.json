@@ -1,0 +1,266 @@
+{
+  "Form Type" : "ACCOUNT OPENING FORM",
+  "PPA ACCOUNT NO" : "PPA860404435255",
+  "PPA Member" : "Existing",
+  "Channel" : "PRS Consultant(Provider)",
+  "Master A/C No" : "",
+  "PARTICULARS OF APPLICANT" : {
+    "Full Name": "Andrew Chan Xhing Hao",
+    "Salutation": "Mr",
+    "NRIC No. (Malaysia)": "860404-43-5255",
+    "Passport No. (Foreigner)": "",
+    "Country Of Issue": "MALAYSIA",
+    "Date of Birth": "04/04/1986",
+    "Gender": "Male",
+    "Place of Birth": "SELANGOR",
+    "Age": "39",
+    "Marital": "Single",
+    "Race": "Chinese",
+    "Nationality": "Malaysian",
+    "Mother's Maiden Name": "TEO LILY",
+    "Source Of Fund": "Salary / Business Income",
+    "Source Of Wealth": "Salary or commission from current and / or past employment",
+    "Are you residing outside Malaysia": "No",
+    "If yes, what reason(s) have provided for investing in Malaysia": "",
+    "Employment Status": "Employed",
+    "Occupation": "GRAB DRIVER",
+    "Name of Employer/Business": "ANDREW CHAN XHING HAO",
+    "Office of Employer/Business": "In Malaysia",
+    "Nature of Business": "Others(DRIVER)",
+    "Household Income": "RM3,001 - RM5,000"
+  },
+
+  "Correspondence Address and Contact Detalis" : {
+    "Correspondence Address": "29 JALAN USJ 9/3A,",
+    "Postcode": "47620",
+    "City": "SUBANG JAYA",
+    "State": "SELANGOR",
+    "Country": "MALAYSIA",
+    "Tel": {
+      "Mobile": "0122272442",
+      "Home": "",
+      "Office": ""
+    },
+    "Email Address": "andrewchanxh86@gmail.com"
+  },
+
+  "Current Residence Address": {
+    "Residence Address" : "",
+    "Postcode" : "",
+    "City" : "",
+    "State" : "",
+    "Country" : ""
+  },
+
+  "Contribution Details" : {
+    "Transaction Type" : "Top-up",
+    "Contribution Type" : "Individual",
+    "Fund Allocation" : "Self-section option as follows",
+    "Fund Name - Amount" : {
+      "AIA PAM - GROWTH FUND" : 3000,
+      "AIA PAM - MODERATE FUND" : 0,
+      "AIA PAM - CONSERVATIVE FUND" : 0,
+      "AIA PAM - ISLAMIC MODERATE FUND" : 0,
+      "AIA PAM - GLOBAL ISLAMIC GROWTH FUND" : 0,
+      "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND" : 0,
+      "AIA PAM - DIVIDEND INCOME FUND" : 0
+    }
+  },
+
+  "Payment Mode / Method" : {
+    "Cheque / Bank Draft" : {
+      "Payer Bank" : "",
+      "Cheque No." : "",
+      "Amount(RM)" : ""
+    },
+    "Telegraphic / Internet Banking Transfer" : {
+      "Payer Bank" : "CIMB",
+      "Ref No." : "71237067",
+      "Amount(RM)" : 3000
+    },
+    "Direct Debit" : {
+      "Direct Debit" : "",
+      "Deduction Date" : "",
+      "Payer Bank" : "",
+      "Account No" : "",
+      "Amount(RM)" : ""
+    },
+    "Transfer in Form" : {
+      "Provider's Name": "",
+      "Amount (RM) " : ""
+    }
+  },
+
+  "PRS Customer DUE DILIGENCE" : {
+    "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?" : "No",
+    "Payor / Contributor Details" : {
+      "Name of Payor" : "TEO LILY",
+      "NRIC / Passport Number" : "580921-01-5674",
+      "Date of Birth" : "21/09/1958",
+      "Gender" : "Female",
+      "Nationality" : "MALAYSIAN",
+      "Occupation" : "RETIREE",
+      "Contact No" : "012-2272442",
+      "E-mail Address" : "ESTHERTE058@LIVE.COM",
+      "Payor / Contributor Correspondence Address" : "NO 29, USJ 9/3A, USJ 9, 47620, SUBANG JAYA, SELANGOR.",
+      "Relationship with Payor" : "Parent",
+      "Source of Fund" : "Personal Savings",
+      "Source of Wealth" : "Savings from past employment or Business",
+      "I, being the unit holder, hereby confirm that" : true,
+      "Applicable for FOREIGN NATION ONLY" : {
+        "Residing outside Malaysia" : "",
+        "If yes, what reason(s) has / have been provided for investing in Malaysia" : ""
+      }
+    }
+  },
+
+  "Foreign Account Tax Compliance ACT Declaration" : {
+    "US Person Declaration" : {
+      "Are you a US Citizen": "No",
+      "Did you hold a US Permanent Resident Card (Green Card)": "No",
+      "Are you a US Resident": "No",
+      "US Person" : false,
+      "Non Us Person" : true
+    },
+    "US Person Change of Circumstances" : {
+      "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax" : true
+    },
+    "FATCA Data Privacy Waiver" : {
+      "APAM and its affiliates" : true
+    }
+  },
+
+  "Common Reporting Standards - SELF Certification FORM" : {
+    "Do you have any tax residency in country(ies) other than Malaysia" : "No"
+  },
+
+  "Declaration and Signature" : {
+    "Name (as per NRIC / Passport)" : "Andrew Chan Xhing Hao",
+    "Date(DD/MM/YYYY)" : "18/03/2026",
+
+    "PRS CONSULTANT USE" : {
+      "Counsultant's Name" : "CHEU LAI KUAN",
+      "FIMM Consultant Code" : "P065000286",
+      "Life Planner Code" : "76884",
+      "Contact No" : "0192814230"
+    },
+    "For Office Use" : {
+      "Date & Time Recieved": "24/03/2026",
+      "Verified by & Date" : ""
+    }
+  },
+  "PRS Client Consultant FORM" : {
+    "Full Name" : "Andrew Chan Xhing Hao",
+    "NRIC NO / Passport No" : "860404435255",
+    "Vulnerable Client Assessment" : {
+      "Disclosure by Client": "None of the above",
+      "Assessment by PRS Consultant" : "Non-Vulnerable Client"
+    },
+    "For Vulnerable Client Only" : {
+      "I hereby Confirm that the information provided by me in this form is true and correct" : false,
+      "I will bring a companion with me for my vulnerability assessment purposes" : false
+    },
+    "Understanding Your Needs And Risk Profile" : {
+      "My age is" : "Below 45",
+      "My household Income" : "RM0 - RM50,000",
+      "I am a client who is" : "Aggressive - Able to tolerate high risk",
+      "I have investment in" : "Growth stocks/funds",
+      "My Investment objective is to achieve" : "Capital Growth",
+      "My Investment duration period is" : "More than 10 years",
+      "Risk Tpye" : "Aggressive",
+      "Risk Scoring" : "22 and above"
+    },
+    "Acknowledgment for Client Only" : {
+      "I have decided to invest in fund(s) that align with my risk scoring recommendation" : true,
+      "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation" : false,
+      "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'" : false
+    },
+    "Acknowledgment for PRS Consultant Only" : {
+      "I declare that I have assessed the client's vulnerability and risk profile." : true
+    },
+    "PRS Consultant's Signature" : {
+      "Consultant's Name" : "CHEU LAI KUAN",
+      "Consultant's Code" : "PO65000286",
+      "Date" : "18/03/2026"
+    }
+  },
+
+  "Payment Reciept" : {
+    "Reference ID" : "71237067",
+    "Beneficiary name" : "APAM SDN BHD",
+    "Beneficiary Account Number" : "0018 4400 00",
+    "Receiving Bank" : "DEUTSCHE BANK (MSIA) BERHAD",
+    "Receipt Reference" : "860404435255_Andrew",
+    "Payment Details" : "PRS",
+    "Amount": "RM 3,000.00"
+  },
+
+  "NOMINATION FORM" : {
+    "Member Information" : {
+      "Name" : "",
+      "PPA Account No" : "",
+      "Mobile No" : "",
+      "Email-Address" : ""
+    },
+    "Information of Nomination" : {
+      "NRIC NO" : "",
+      "Information of Nominee" : {
+        "Name": "",
+        "NRIC No" : ""
+      },
+      "Contact Details" : {
+        "Mobile No" : "",
+        "Email": ""
+      },
+      "Percent" : 0
+    },
+    "Declaration" : {
+      "Signature of the PRS Member" : "",
+      "Date" : "25/03/2026"
+    },
+    "Witness Attestation" : {
+      "Full Name" : "",
+      "Date" : "",
+      "Mobile No" : "",
+      "NRIC" : "",
+      "Full Address" : ""
+    },
+    "For PRS Consultant Use": {
+      "Submission By" : "PRS Consultant",
+      "Consultant Code" : "",
+      "Consultant Name" : "",
+      "Consultant NRIC" : "",
+      "Consultant H/P No" : "",
+      "Branch Name & Code" : "",
+      "Date" : ""
+    },
+    "For PRS Provider Use" : {
+      "Recieved From" : "",
+      "Checked by" : {
+        "Staff Name" : "",
+        "PRS Provider" : "",
+        "Signature" : "",
+        "Date" : "",
+        "Branch Name" : "",
+        "Checklist" : ""
+      }
+    },
+    "For PPA use Only" : {
+      "Recieved From" : "",
+      "Status" : "",
+      "Check & Processed By" : {
+        "Staff name" : "",
+        "Date" : "",
+        "Time" : ""
+      }
+    }
+  },
+
+  "Government Identity Proof" : {
+    "Name" : "TEO LILY",
+    "NRIC No" : "580921-01-5874",
+    "Address" : "NO 28 ,JALAN USJ 9/3A ,47620 SUBANG JAYA, SELANGOR",
+    "Citizenship" : "MALAYSIAN",
+    "Gender" : "Female"
+  }
+}

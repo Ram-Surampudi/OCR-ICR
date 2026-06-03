@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA710506085344",
+    "PPA Member": "Existing",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "5041625836",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "TIO MOOI LING",
+        "Salutation": "Ms.",
+        "NRIC No. (Malaysia)": "710506085344",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "",
+        "Date of Birth": "06/05/1971",
+        "Gender": "Female",
+        "Place of Birth": "PERAK",
+        "Age": "54",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "TAN AH MOI",
+        "Source Of Fund": "Salary / Business income",
+        "Source Of Wealth": "Salary or commission from current and/or past employment",
+        "Are you residing outside Malaysia": "",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Self-employed",
+        "Occupation": "LIFE PLANNER",
+        "Name of Employer/Business": "AIA BERHAD",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Professional Service Provider",
+        "Household Income": "RM5,001-RM8,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "NO 11, THE HILL PAVILION, JALAN TAMAN CANTIK",
+        "Postcode": "11500",
+        "City": "AYER ITAM",
+        "State": "PULAU PINANG",
+        "Country": "Malaysia",
+        "Tel": {
+            "Mobile": "0124773428",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "MICHELLETI0@YAHOO.COM"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "Top-up",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection option",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 30000,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 0
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "PUBLIC BANK BERHAD",
+            "Ref No.": "593340",
+            "Amount(RM)": 30000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "TIO MOOI LING",
+        "Date(DD/MM/YYYY)": "25/03/2026",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "TIO MOOI LING",
+            "FIMM Consultant Code": "C005-08-00277 (P/2016/1804)",
+            "Life Planner Code": "02377-48605",
+            "Contact No": "012-4773429"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "TIO MOOI LING",
+        "NRIC NO / Passport No": "710506-08-5344",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "45 to 54",
+            "My household Income": "RM50,001-RM100,000",
+            "I am a client who is": "Moderate - Able to tolerate some risk",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": false,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": true,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "TIO MOOI LING",
+            "Consultant's Code": "02377-48605",
+            "Date": "25/03/2026"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "593340",
+        "Beneficiary name": "APAM SDN BHD",
+        "Beneficiary Account Number": "0018440000",
+        "Receiving Bank": "Deutsche Bank (Malaysia) Berhad",
+        "Receipt Reference": "20260325PBBEMYKL0100OT11032923",
+        "Payment Details": "TioMooiLing / 710506085344",
+        "Amount": "30000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "TIO MOOI LING",
+        "NRIC No": "710506085344",
+        "Address": "NO 11, THE HILL PAVILION, JALAN TAMAN CANTIK, 11500 AYER ITAM, PULAU PINANG",
+        "Citizenship": "Malaysia",
+        "Gender": "Female"
+    }
+}

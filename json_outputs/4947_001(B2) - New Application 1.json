@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA8604305235",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "EE KOK SIN",
+        "Salutation": "Mr",
+        "NRIC No. (Malaysia)": "860430305235",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "MALAYSIA",
+        "Date of Birth": "30/04/1986",
+        "Gender": "Male",
+        "Place of Birth": "MELAKA",
+        "Age": "39",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "TOH AH MOY",
+        "Source Of Fund": "Personal savings",
+        "Source Of Wealth": "",
+        "Are you residing outside Malaysia": "",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Self-employed",
+        "Occupation": "BUSINESSMAN",
+        "Name of Employer/Business": "KEDAI RUNCIT",
+        "Office of Employer/Business": "Malaysia",
+        "Nature of Business": "Food & Beverages",
+        "Household Income": "RM5,001-RM8,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "NO 2 JALAN DESA DUYONG 2 TAMAN DESA DUYONG",
+        "Postcode": "75460",
+        "City": "MELAKA",
+        "State": "MELAKA",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0126288415",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "koksinee@gmail.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 2000,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 1000
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "AMBANK",
+            "Ref No.": "RPP20251223055748",
+            "Amount(RM)": 3000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "No",
+        "Payor / Contributor Details": {
+            "Name of Payor": "LOW KWEE TING",
+            "NRIC / Passport Number": "850409045028",
+            "Date of Birth": "09/04/1985",
+            "Gender": "Female",
+            "Nationality": "MALAYSIAN",
+            "Occupation": "HOUSEWIFE",
+            "Contact No": "0136288415",
+            "E-mail Address": "koksinee@gmail.com",
+            "Payor / Contributor Correspondence Address": "NO 2 JALAN DESA DUYONG 2, TAMAN DESA DUYONG 75460 MELAKA",
+            "Relationship with Payor": "Spouse",
+            "Source of Fund": "Personal savings",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": true,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "EE KOK SIN",
+        "Date(DD/MM/YYYY)": "26/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "ONG CHAI YING",
+            "FIMM Consultant Code": "P-065-0-24507",
+            "Life Planner Code": "02868-39446",
+            "Contact No": "018-319 8658"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "EE KOK SIN",
+        "NRIC NO / Passport No": "860430305235",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "35 to 54",
+            "My household Income": "RM5,001 - RM8,000",
+            "I am a client who is": "Moderate - Able to tolerate some risks",
+            "I have investment in": "I am new to investment",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Moderate",
+            "Risk Scoring": "18"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": true,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": false,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "ONG CHAI YING",
+            "Consultant's Code": "P-065-0-24507",
+            "Date": "26/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "RPP20251223055748",
+        "Beneficiary name": "APAM SDN BHD",
+        "Beneficiary Account Number": "0018440000 Deutsche Bank (Malaysia) Berhad",
+        "Receiving Bank": "Deutsche Bank (Malaysia) Berhad",
+        "Receipt Reference": "860430305235",
+        "Payment Details": "EE Kok Sin",
+        "Amount": "RM 3,000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "EE KOK SIN",
+        "NRIC No": "860430305235",
+        "Address": "NO 14 JALAN DESA DUYONG 11 TAMAN DESA DUYONG 75460 MELAKA MELAKA",
+        "Citizenship": "MALAYSIAN",
+        "Gender": "Male"
+    }
+}

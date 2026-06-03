@@ -1,0 +1,1007 @@
+{
+  "file1": "062-branch-27032026 - New Application 2",
+  "file2": "062-branch-27032026 - New Application 2",
+  "match_percentage": 91.56626506024097,
+  "matched_count": 152,
+  "total_fields": 166,
+  "matched": [
+    {
+      "field": "PPA ACCOUNT NO",
+      "chat-gpt_value": "PPA580524105588",
+      "original_value": "PPA580524105588",
+      "score": 100
+    },
+    {
+      "field": "PPA Member",
+      "chat-gpt_value": "Existing",
+      "original_value": "Existing",
+      "score": 100
+    },
+    {
+      "field": "Channel",
+      "chat-gpt_value": "PRS Consultant (Provider)",
+      "original_value": "PRS Consultant(Provider)",
+      "score": 100
+    },
+    {
+      "field": "Master A/C No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Full Name",
+      "chat-gpt_value": "PHANG HOI ING",
+      "original_value": "PHANG HOI ING",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.NRIC No. (Malaysia)",
+      "chat-gpt_value": "580524-10-5588",
+      "original_value": "580524-10-5588",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Passport No. (Foreigner)",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Country Of Issue",
+      "chat-gpt_value": "MALAYSIA",
+      "original_value": "MALAYSIA",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Date of Birth",
+      "chat-gpt_value": "24/05/1958",
+      "original_value": "24/05/1958",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Gender",
+      "chat-gpt_value": "Female",
+      "original_value": "Female",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Place of Birth",
+      "chat-gpt_value": "KLANG",
+      "original_value": "KLANG",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Age",
+      "chat-gpt_value": "67",
+      "original_value": "67",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Marital",
+      "chat-gpt_value": "Single",
+      "original_value": "Single",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Race",
+      "chat-gpt_value": "Chinese",
+      "original_value": "Chinese",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Nationality",
+      "chat-gpt_value": "Malaysian",
+      "original_value": "Malaysian",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Mother's Maiden Name",
+      "chat-gpt_value": "LIM SHARN HUA",
+      "original_value": "LIN SHARN HUA",
+      "score": 90.91
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Source Of Fund",
+      "chat-gpt_value": "Salary / Business income",
+      "original_value": "Salary / Business Income",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Source Of Wealth",
+      "chat-gpt_value": "Salary or commission from current and/or past employment",
+      "original_value": "Salary or commission from current and / or past employment",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Are you residing outside Malaysia",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.If yes, what reason(s) have provided for investing in Malaysia",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Employment Status",
+      "chat-gpt_value": "Employed",
+      "original_value": "Employed",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Occupation",
+      "chat-gpt_value": "SENIOR ADMINISTRATIONIST / MANAGER",
+      "original_value": "SENIOR ADMINISTRATION/MANAGER",
+      "score": 94.74
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Name of Employer/Business",
+      "chat-gpt_value": "Q-TWO (M) SDN BHD",
+      "original_value": "Q-TWO (M) SDN BHD",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Office of Employer/Business",
+      "chat-gpt_value": "In Malaysia",
+      "original_value": "In Malaysia",
+      "score": 100
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Household Income",
+      "chat-gpt_value": "RM5,001-RM8,000",
+      "original_value": "RM5,001 - RM8,000",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Correspondence Address",
+      "chat-gpt_value": "NO 11, JALAN JENJARIS 4, BANDAR BOTANIC",
+      "original_value": "NO. 1, JALAN JENJARIS 4 , BANDAR BOTANIC ",
+      "score": 98.36
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Postcode",
+      "chat-gpt_value": "41200",
+      "original_value": "41200",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.City",
+      "chat-gpt_value": "KLANG",
+      "original_value": "KLANG",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.State",
+      "chat-gpt_value": "SELANGOR",
+      "original_value": "SELANGOR",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Country",
+      "chat-gpt_value": "MALAYSIA",
+      "original_value": "MALAYSIA",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Tel.Mobile",
+      "chat-gpt_value": "01163239654",
+      "original_value": "0163239654",
+      "score": 95.24
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Tel.Home",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Tel.Office",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Current Residence Address.Residence Address",
+      "chat-gpt_value": "AS ABOVE",
+      "original_value": "ASABOUE",
+      "score": 85.71
+    },
+    {
+      "field": "Current Residence Address.Postcode",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Current Residence Address.City",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Current Residence Address.State",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Current Residence Address.Country",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Transaction Type",
+      "chat-gpt_value": "Top-up",
+      "original_value": "Top-up",
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Contribution Type",
+      "chat-gpt_value": "Individual",
+      "original_value": "Individual",
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - GROWTH FUND",
+      "chat-gpt_value": 10000,
+      "original_value": 10000,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - MODERATE FUND",
+      "chat-gpt_value": 10000,
+      "original_value": 10000,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - CONSERVATIVE FUND",
+      "chat-gpt_value": 10000,
+      "original_value": 10000,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - ISLAMIC MODERATE FUND",
+      "chat-gpt_value": 10000,
+      "original_value": 10000,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - GLOBAL ISLAMIC GROWTH FUND",
+      "chat-gpt_value": 8000,
+      "original_value": 8000,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - DYNAMIC ASIA EX-JAPAN FUND",
+      "chat-gpt_value": 0,
+      "original_value": 0,
+      "score": 100
+    },
+    {
+      "field": "Contribution Details.Fund Name - Amount.AIA PAM - DIVIDEND INCOME FUND",
+      "chat-gpt_value": 0,
+      "original_value": 0,
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Cheque / Bank Draft.Payer Bank",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Cheque / Bank Draft.Cheque No.",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Cheque / Bank Draft.Amount(RM)",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Telegraphic / Internet Banking Transfer.Payer Bank",
+      "chat-gpt_value": "HLB",
+      "original_value": "HLB",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Telegraphic / Internet Banking Transfer.Ref No.",
+      "chat-gpt_value": "20260326HLBBMYKL010ORB35462148",
+      "original_value": "20260326HLBBMYKL010RB35462148",
+      "score": 98.31
+    },
+    {
+      "field": "Payment Mode / Method.Telegraphic / Internet Banking Transfer.Amount(RM)",
+      "chat-gpt_value": 48000,
+      "original_value": 48000,
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Direct Debit.Direct Debit",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Direct Debit.Deduction Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Direct Debit.Payer Bank",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Direct Debit.Account No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Direct Debit.Amount(RM)",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Transfer in Form.Provider's Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Payment Mode / Method.Transfer in Form.Amount (RM) ",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?",
+      "chat-gpt_value": "Yes",
+      "original_value": "Yes",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Name of Payor",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.NRIC / Passport Number",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Date of Birth",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Gender",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Nationality",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Occupation",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Contact No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.E-mail Address",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Payor / Contributor Correspondence Address",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Relationship with Payor",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Source of Fund",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Source of Wealth",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.I, being the unit holder, hereby confirm that",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Applicable for FOREIGN NATION ONLY.Residing outside Malaysia",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Customer DUE DILIGENCE.Payor / Contributor Details.Applicable for FOREIGN NATION ONLY.If yes, what reason(s) has / have been provided for investing in Malaysia",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Declaration.Are you a US Citizen",
+      "chat-gpt_value": "No",
+      "original_value": "No",
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Declaration.Did you hold a US Permanent Resident Card (Green Card)",
+      "chat-gpt_value": "No",
+      "original_value": "No",
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Declaration.Are you a US Resident",
+      "chat-gpt_value": "No",
+      "original_value": "No",
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Declaration.US Person",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Declaration.Non Us Person",
+      "chat-gpt_value": true,
+      "original_value": true,
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.US Person Change of Circumstances.I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax",
+      "chat-gpt_value": true,
+      "original_value": true,
+      "score": 100
+    },
+    {
+      "field": "Foreign Account Tax Compliance ACT Declaration.FATCA Data Privacy Waiver.APAM and its affiliates",
+      "chat-gpt_value": true,
+      "original_value": true,
+      "score": 100
+    },
+    {
+      "field": "Common Reporting Standards - SELF Certification FORM.Do you have any tax residency in country(ies) other than Malaysia",
+      "chat-gpt_value": "No",
+      "original_value": "No",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.Name (as per NRIC / Passport)",
+      "chat-gpt_value": "PHANG HOI ING",
+      "original_value": "PHANG HOI ING",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.Date(DD/MM/YYYY)",
+      "chat-gpt_value": "26/03/2026",
+      "original_value": "26/03/2026",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.PRS CONSULTANT USE.Counsultant's Name",
+      "chat-gpt_value": "WYNNE TAN",
+      "original_value": "WYNNE TAN",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.PRS CONSULTANT USE.FIMM Consultant Code",
+      "chat-gpt_value": "P-0065-0-20194",
+      "original_value": "P-065-0-20794",
+      "score": 85.71
+    },
+    {
+      "field": "Declaration and Signature.PRS CONSULTANT USE.Life Planner Code",
+      "chat-gpt_value": "74590",
+      "original_value": "74590",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.PRS CONSULTANT USE.Contact No",
+      "chat-gpt_value": "016-2216366",
+      "original_value": "016-2216366",
+      "score": 100
+    },
+    {
+      "field": "Declaration and Signature.For Office Use.Date & Time Recieved",
+      "chat-gpt_value": "27/3/2026",
+      "original_value": "27/3/2026",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Full Name",
+      "chat-gpt_value": "PHANG HOI ING",
+      "original_value": "PHANG HOI ING",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.NRIC NO / Passport No",
+      "chat-gpt_value": "580524-10-5588",
+      "original_value": "580524.10.5588",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Vulnerable Client Assessment.Disclosure by Client",
+      "chat-gpt_value": "Elderly (60 and above) and uncomfortable with using technology for investment purposes",
+      "original_value": "Elderly(60 and above;and uncomfortable with using technology for investment purposes);and/or",
+      "score": 96.69
+    },
+    {
+      "field": "PRS Client Consultant FORM.Vulnerable Client Assessment.Assessment by PRS Consultant",
+      "chat-gpt_value": "Non-vulnerable Client",
+      "original_value": "Non-Vulnerable Client",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.For Vulnerable Client Only.I hereby Confirm that the information provided by me in this form is true and correct",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.For Vulnerable Client Only.I will bring a companion with me for my vulnerability assessment purposes",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.My age is",
+      "chat-gpt_value": "55 and above",
+      "original_value": "55 and above",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.My household Income",
+      "chat-gpt_value": "RM5,001-RM10,000",
+      "original_value": "RM50,001 - RM100,000",
+      "score": 92.86
+    },
+    {
+      "field": "PRS Client Consultant FORM.Acknowledgment for Client Only.I have decided to invest in fund(s) that align with my risk scoring recommendation",
+      "chat-gpt_value": true,
+      "original_value": true,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Acknowledgment for Client Only.I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Acknowledgment for Client Only.I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'",
+      "chat-gpt_value": false,
+      "original_value": false,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.Acknowledgment for PRS Consultant Only.I declare that I have assessed the client's vulnerability and risk profile.",
+      "chat-gpt_value": true,
+      "original_value": true,
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.PRS Consultant's Signature.Consultant's Code",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "PRS Client Consultant FORM.PRS Consultant's Signature.Date",
+      "chat-gpt_value": "26/03/2026",
+      "original_value": "26/03/2026",
+      "score": 100
+    },
+    {
+      "field": "Payment Reciept.Reference ID",
+      "chat-gpt_value": "20260326HLBBMYKL010ORB35462148",
+      "original_value": "20260326HLBBMYKL010ORB35462148",
+      "score": 100
+    },
+    {
+      "field": "Payment Reciept.Beneficiary name",
+      "chat-gpt_value": "APAM SDN BHD",
+      "original_value": "APAM SDN BHD",
+      "score": 100
+    },
+    {
+      "field": "Payment Reciept.Beneficiary Account Number",
+      "chat-gpt_value": "XXXXXX0000",
+      "original_value": "XXXXXX0000",
+      "score": 100
+    },
+    {
+      "field": "Payment Reciept.Receiving Bank",
+      "chat-gpt_value": "DEUTSCHE BANK (MALAYSIA) BERHAD",
+      "original_value": "DEUTSCHE BANK (MSIA) BERHAD",
+      "score": 91.67
+    },
+    {
+      "field": "Payment Reciept.Receipt Reference",
+      "chat-gpt_value": "PRS saving investment",
+      "original_value": "PRS saving investment",
+      "score": 100
+    },
+    {
+      "field": "Payment Reciept.Amount",
+      "chat-gpt_value": "48000.00",
+      "original_value": "RM 48,000.00",
+      "score": 87.5
+    },
+    {
+      "field": "NOMINATION FORM.Member Information.Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Member Information.PPA Account No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Member Information.Mobile No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Member Information.Email-Address",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.NRIC NO",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.Information of Nominee.Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.Information of Nominee.NRIC No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.Contact Details.Mobile No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.Contact Details.Email",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Information of Nomination.Percent",
+      "chat-gpt_value": 0,
+      "original_value": 0,
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Declaration.Signature of the PRS Member",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Declaration.Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Witness Attestation.Full Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Witness Attestation.Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Witness Attestation.Mobile No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Witness Attestation.NRIC",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.Witness Attestation.Full Address",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Submission By",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Consultant Code",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Consultant Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Consultant NRIC",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Consultant H/P No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Branch Name & Code",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Consultant Use.Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Recieved From",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.Staff Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.PRS Provider",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.Signature",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.Branch Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PRS Provider Use.Checked by.Checklist",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PPA use Only.Recieved From",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PPA use Only.Status",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PPA use Only.Check & Processed By.Staff name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PPA use Only.Check & Processed By.Date",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NOMINATION FORM.For PPA use Only.Check & Processed By.Time",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Government Identity Proof.Name",
+      "chat-gpt_value": "PHANG HOI ING",
+      "original_value": "PHANG HOI ING",
+      "score": 100
+    },
+    {
+      "field": "Government Identity Proof.NRIC No",
+      "chat-gpt_value": "580524-10-5588",
+      "original_value": "580524-10-5588",
+      "score": 100
+    },
+    {
+      "field": "Government Identity Proof.Address",
+      "chat-gpt_value": "NO 11 JALAN JENJARIS 4, BANDAR BOTANIC, 41200 KLANG, SELANGOR",
+      "original_value": "NO 1,JALAN JENJARIS 4 , BANDAR BOTANIC , 41200 KLAN , SELANGOR",
+      "score": 97.92
+    },
+    {
+      "field": "Government Identity Proof.Citizenship",
+      "chat-gpt_value": "WARGANEGARA",
+      "original_value": "WARGANEGARA",
+      "score": 100
+    },
+    {
+      "field": "Government Identity Proof.Gender",
+      "chat-gpt_value": "PEREMPUAN",
+      "original_value": "PEREMPUAN",
+      "score": 100
+    }
+  ],
+  "mismatched": [
+    {
+      "field": "Form Type",
+      "chat-gpt_value": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+      "original_value": "ACCOUNT OPENING FORM",
+      "score": 58.06
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Salutation",
+      "chat-gpt_value": "Mr",
+      "original_value": "Ms.",
+      "score": 50.0
+    },
+    {
+      "field": "PARTICULARS OF APPLICANT.Nature of Business",
+      "chat-gpt_value": "LOGISTIC",
+      "original_value": "Others - LOGISTIC",
+      "score": 72.73
+    },
+    {
+      "field": "Correspondence Address and Contact Detalis.Email Address",
+      "chat-gpt_value": "phanghoiing@q-two.com.my",
+      "original_value": "patricia@qtwo.com.my",
+      "score": 70.27
+    },
+    {
+      "field": "Contribution Details.Fund Allocation",
+      "chat-gpt_value": "Self-selection",
+      "original_value": "Self-section option as follows",
+      "score": 56.41
+    },
+    {
+      "field": "Declaration and Signature.For Office Use.Verified by & Date",
+      "chat-gpt_value": "LIAW SAU CHIEN, 27/3/2026",
+      "original_value": "062/PRS/2026/004",
+      "score": 31.25
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.I am a client who is",
+      "chat-gpt_value": "Moderate \u00e2\u20ac\u201c Able to tolerate some risks",
+      "original_value": "Agressive - Able to tolerate high risks",
+      "score": 66.67
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.I have investment in",
+      "chat-gpt_value": "Growth stocks/funds; Dividend stocks/funds",
+      "original_value": "Growth stocks/funds",
+      "score": 64.15
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.My Investment objective is to achieve",
+      "chat-gpt_value": "Capital growth and income",
+      "original_value": "Capital Growth",
+      "score": 74.29
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.My Investment duration period is",
+      "chat-gpt_value": "5 to 10 years",
+      "original_value": "More than 10 years",
+      "score": 64.0
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.Risk Tpye",
+      "chat-gpt_value": "Moderate",
+      "original_value": "Aggressive",
+      "score": 22.22
+    },
+    {
+      "field": "PRS Client Consultant FORM.Understanding Your Needs And Risk Profile.Risk Scoring",
+      "chat-gpt_value": "18",
+      "original_value": "22 and above",
+      "score": 0.0
+    },
+    {
+      "field": "PRS Client Consultant FORM.PRS Consultant's Signature.Consultant's Name",
+      "chat-gpt_value": "WYNNE TAN",
+      "original_value": "",
+      "score": 0.0
+    },
+    {
+      "field": "Payment Reciept.Payment Details",
+      "chat-gpt_value": "DuitNow to Account",
+      "original_value": "",
+      "score": 0.0
+    }
+  ]
+}

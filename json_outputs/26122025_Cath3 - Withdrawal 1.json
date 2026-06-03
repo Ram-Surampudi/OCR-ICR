@@ -1,0 +1,74 @@
+{
+    "Name": "TAY KOK TING",
+    "PPA No": "701203135047",
+    "Master Acc No": "5042807736",
+    "NRIC No": "701203135047",
+    "Passport": "",
+    "Country of Issue": "",
+    "H/P No": "0138087626",
+    "Office/Home No": "",
+    "Income Tax No": "SG10674407000",
+    "Email Address": "angela331@gmail.com",
+    "Agent Name": "Stefanie Law Lih Yun",
+    "Agent Code": "6679N",
+    "Agent Contact No": "0168684124",
+    "I would like to withdraw my contribution on the following basis": "Permanent Departure from Malaysia",
+    "Please state purpose of withdrawal if the withdrawal amount equal or exceeding RM200,000 or 200,000 units": "",
+    "AIA PAM - Growth Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM - Moderate Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM - Conservative Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM - Islamic Moderate Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM - Global Islamic Growth Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM- Dynamic Asia Ex-Japan Fund": {
+        "RM": "",
+        "Units": ""
+    },
+    "AIA PAM - Dividend Income Fund ": {
+        "RM": "",
+        "Units": ""
+    },
+    "TOTAL": "",
+    "Bank": "Hong Leong Bank",
+    "ACCOUNT NO": "01600129517",
+    "Name (declarant/applicant)": "TAY KOK TING",
+    "NRIC/Passport (declarant/applicant)": "701203135047",
+    "Date (declaration)": "24/12/2025",
+    "Name of beneficiary": "",
+    "NRIC/Passport (beneficiary)": "",
+    "Contact No (beneficiary)": "",
+    "Date (beneficiary declaration)": "",
+    "CHECKLIST FOR WITHDRAWAL": {
+        "CHECK AVAILABILITY PPA ACCOUNT": {
+            "1.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+            "1.2": "CHECK SERVICE PROVIDER'S PORTAL FOR DETAILS OF CONTRIBUTION"
+        },
+        "AIA WITHDRAWAL FORM": {
+            "2.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+            "2.2": "CUSTOMER FILL UP THE PPA ACCOUNT NUMBER IF THERE IS ONE",
+            "2.3": "COOLING OFF IS NOT ALLOWED IF THE APPLICANT IS A STAFF OF A PRS PROVIDER",
+            "2.4": "STAFF FILL UP THE BRANCH REF NUMBER IN THE FORM"
+        },
+        "CUSTOMER'S DETAILS (KNOW YOUR CUSTOMER)": {
+            "3.1": "CHECK CUSTOMER'S IDENTITY AND MAKE COPY OF HIS IDENTITY CARD",
+            "3.2": "INFORM THE PFS CONSULTANT BY GIVING A COPY OF THE ACKNOWLEDGEMENT FORM, IF THE CUSTOMER WALKED IN DIRECTLY"
+        },
+        "ACKNOWLEDGEMENT": {
+            "4.1": "ACKNOWLEDGE RECEIPT ON THE WITHDRAWAL FORM"
+        }
+    }
+}

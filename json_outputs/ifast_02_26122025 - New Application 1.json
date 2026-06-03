@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA870611055537",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "LEE YOOK CHIN",
+        "Salutation": "Mr",
+        "NRIC No. (Malaysia)": "870611-05-5537",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "MALAYSIA",
+        "Date of Birth": "11/06/1987",
+        "Gender": "Male",
+        "Place of Birth": "PAHANG",
+        "Age": "38",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "NG OH MENG JUAT",
+        "Source Of Fund": "Salary / Business income",
+        "Source Of Wealth": "Salary or commission from current and/or past employment",
+        "Are you residing outside Malaysia": "No",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Employed",
+        "Occupation": "MANAGER",
+        "Name of Employer/Business": "LEADER ENERGY GROUP BERHAD",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Industrial, Production & Plantation",
+        "Household Income": "RM15,001-RM20,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "C-33A SUBANG PARKHOMES JALAN SS19/1 OFF JALAN KEMAJUAN SUBANG",
+        "Postcode": "47500",
+        "City": "SUBANG JAYA",
+        "State": "SELANGOR",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0167173573",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "PLEE6061@GMAIL.COM"
+    },
+    "Current Residence Address": {
+        "Residence Address": "SAME AS ABOVE",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection option",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 200,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 0
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "",
+            "Ref No.": "",
+            "Amount(RM)": 0
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "LEE YOOK CHIN",
+        "Date(DD/MM/YYYY)": "15/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "Ong Yit Hung",
+            "FIMM Consultant Code": "",
+            "Life Planner Code": "",
+            "Contact No": "0105454323"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "LEE YOOK CHIN",
+        "NRIC NO / Passport No": "870611-05-5537",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "45 to 54",
+            "My household Income": "RM100,001 - RM200,000",
+            "I am a client who is": "Moderate - Able to tolerate some risks",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "5 to 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": false,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": true,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "Ong Yit Hung",
+            "Consultant's Code": "F01054523",
+            "Date": "15/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "",
+        "Beneficiary name": "",
+        "Beneficiary Account Number": "",
+        "Receiving Bank": "",
+        "Receipt Reference": "",
+        "Payment Details": "",
+        "Amount": ""
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "LEE YOOK CHIN",
+        "NRIC No": "870611-05-5537",
+        "Address": "NO 1 JALAN CEMPAKA UTAMA TAMAN CEMPAKA 28700 BENTONG PAHANG",
+        "Citizenship": "MALAYSIA",
+        "Gender": "Male"
+    }
+}

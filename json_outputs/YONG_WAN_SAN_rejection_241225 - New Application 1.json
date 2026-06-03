@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA 651031105614",
+    "PPA Member": "Existing",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "YONG WAN SAN",
+        "Salutation": "Mrs",
+        "NRIC No. (Malaysia)": "651031105614",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "MALAYSIA",
+        "Date of Birth": "31/10/1965",
+        "Gender": "Female",
+        "Place of Birth": "PETALING JAYA",
+        "Age": "60",
+        "Marital": "Single",
+        "Race": "",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "CHAN POH NGAN",
+        "Source Of Fund": "Salary / Business income",
+        "Source Of Wealth": "Salary or commission from current and/or past employment",
+        "Are you residing outside Malaysia": "No",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Employed",
+        "Occupation": "BUSINESS MANAGER",
+        "Name of Employer/Business": "TECHNICAL REST SERVICES SDN BHD",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Professional Service Provider",
+        "Household Income": "RM100,001-RM200,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "D-5-8 TIARA CONDO TAMAN DESA",
+        "Postcode": "58100",
+        "City": "KUALA LUMPUR",
+        "State": "KUALA LUMPUR",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0122133985",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "yongalice28@yahoo.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "Top-up",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 3000,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 0
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "SCB",
+            "Ref No.": "2512-222153158700",
+            "Amount(RM)": 3000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "YONG WAN SAN",
+        "Date(DD/MM/YYYY)": "23/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "GOH SOO TIE",
+            "FIMM Consultant Code": "F02024983",
+            "Life Planner Code": "86055",
+            "Contact No": "0122048399"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "YONG WAN SAN",
+        "NRIC NO / Passport No": "651031-10-5614",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "55 and above",
+            "My household Income": "RM100,001 - RM200,000",
+            "I am a client who is": "Moderate - Able to tolerate some risks",
+            "I have investment in": "Growth stocks/funds; Bonds/Bond funds; Money market funds",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Moderate",
+            "Risk Scoring": "18"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": false,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": true,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "GOH SOO TIE",
+            "Consultant's Code": "F02024983",
+            "Date": "23/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "2512-222153158700",
+        "Beneficiary name": "APAM Sdn Bhd",
+        "Beneficiary Account Number": "0018440000",
+        "Receiving Bank": "DEUTSCHE BANK",
+        "Receipt Reference": "3rd Party Transfer",
+        "Payment Details": "PRS 2026",
+        "Amount": "3000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "YONG WAN SAN",
+        "NRIC No": "651031105614",
+        "Address": "D-5-8 TIARA CONDO TAMAN DESA, 58100 KUALA LUMPUR, MALAYSIA",
+        "Citizenship": "MALAYSIAN",
+        "Gender": "Female"
+    }
+}

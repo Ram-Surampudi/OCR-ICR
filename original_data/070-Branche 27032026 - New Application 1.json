@@ -1,0 +1,268 @@
+{
+  "Form Type" : "ACCOUNT OPENING FORM",
+  "PPA ACCOUNT NO" : "PPA681212055588",
+  "PPA Member" : "Existing",
+  "Channel" : "PRS Consultant(Provider)",
+  "Master A/C No" : "",
+  "PARTICULARS OF APPLICANT" : {
+    "Full Name": "TAN HUEY KEAIN",
+    "Salutation": "Ms",
+    "NRIC No. (Malaysia)": "681212-05-5588",
+    "Passport No. (Foreigner)": "",
+    "Country Of Issue": "",
+    "Date of Birth": "12/12/1968",
+    "Gender": "Female",
+    "Place of Birth": "SEREMBAN",
+    "Age": "57",
+    "Marital": "Married",
+    "Race": "Chinese",
+    "Nationality": "Malaysian",
+    "Mother's Maiden Name": "LIM SEOK HONG",
+    "Source Of Fund": "Salary / Business Income",
+    "Source Of Wealth": "Salary or commission from current and / or past employment",
+    "Are you residing outside Malaysia": "",
+    "If yes, what reason(s) have provided for investing in Malaysia": "",
+    "Employment Status": "Self-Employed",
+    "Occupation": "AGENT",
+    "Name of Employer/Business": "AIA",
+    "Office of Employer/Business": "In Malaysia",
+    "Nature of Business": "Banking and Finance Services",
+    "Household Income": "RM15,001 - RM20,000"
+  },
+
+  "Correspondence Address and Contact Detalis" : {
+    "Correspondence Address": "472 JALAN 52A 11 GREEN STREET HOMES SEREMBAN 2",
+    "Postcode": "70300",
+    "City": "SEREMBAN",
+    "State": "N SEMBILAN",
+    "Country": "MALAYSIA",
+    "Tel": {
+      "Mobile": "9126030279",
+      "Home": "",
+      "Office": ""
+    },
+    "Email Address": "cywong23@yahoo.com"
+  },
+
+  "Current Residence Address": {
+    "Residence Address" : "",
+    "Postcode" : "",
+    "City" : "",
+    "State" : "",
+    "Country" : ""
+  },
+
+  "Contribution Details" : {
+    "Transaction Type" : "Top-up",
+    "Contribution Type" : "Individual",
+    "Fund Allocation" : "Self-section option as follows",
+    "Fund Name - Amount" : {
+      "AIA PAM - GROWTH FUND" : 0,
+      "AIA PAM - MODERATE FUND" : 0,
+      "AIA PAM - CONSERVATIVE FUND" : 0,
+      "AIA PAM - ISLAMIC MODERATE FUND" : 0,
+      "AIA PAM - GLOBAL ISLAMIC GROWTH FUND" : 0,
+      "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND" : 0,
+      "AIA PAM - DIVIDEND INCOME FUND" : 90000
+    }
+  },
+
+  "Payment Mode / Method" : {
+    "Cheque / Bank Draft" : {
+      "Payer Bank" : "",
+      "Cheque No." : "",
+      "Amount(RM)" : ""
+    },
+    "Telegraphic / Internet Banking Transfer" : {
+      "Payer Bank" : "MAYBANK",
+      "Ref No." : "686240055M,632853264M,558363868M",
+      "Amount(RM)" : "30000, 30000, 30000"
+    },
+    "Direct Debit" : {
+      "Direct Debit" : "",
+      "Deduction Date" : "",
+      "Payer Bank" : "",
+      "Account No" : "",
+      "Amount(RM)" : ""
+    },
+    "Transfer in Form" : {
+      "Provider's Name": "",
+      "Amount (RM) " : ""
+    }
+  },
+
+  "PRS Customer DUE DILIGENCE" : {
+    "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?" : "Yes",
+    "Payor / Contributor Details" : {
+      "Name of Payor" : "",
+      "NRIC / Passport Number" : "",
+      "Date of Birth" : "",
+      "Gender" : "",
+      "Nationality" : "",
+      "Occupation" : "",
+      "Contact No" : "",
+      "E-mail Address" : "",
+      "Payor / Contributor Correspondence Address" : "",
+      "Relationship with Payor" : "",
+      "Source of Fund" : "",
+      "Source of Wealth" : "",
+      "I, being the unit holder, hereby confirm that" : false,
+      "Applicable for FOREIGN NATION ONLY" : {
+        "Residing outside Malaysia" : "",
+        "If yes, what reason(s) has / have been provided for investing in Malaysia" : ""
+      }
+    }
+  },
+
+  "Foreign Account Tax Compliance ACT Declaration" : {
+    "US Person Declaration" : {
+      "Are you a US Citizen": "No",
+      "Did you hold a US Permanent Resident Card (Green Card)": "No",
+      "Are you a US Resident": "No",
+      "US Person" : false,
+      "Non Us Person" : true
+    },
+    "US Person Change of Circumstances" : {
+      "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax" : true
+    },
+    "FATCA Data Privacy Waiver" : {
+      "APAM and its affiliates" : true
+    }
+  },
+
+  "Common Reporting Standards - SELF Certification FORM" : {
+    "Do you have any tax residency in country(ies) other than Malaysia" : "No"
+  },
+
+  "Declaration and Signature" : {
+    "Name (as per NRIC / Passport)" : "TAN HUEY KEAIN",
+    "Date(DD/MM/YYYY)" : "26/03/2026",
+
+    "PRS CONSULTANT USE" : {
+      "Counsultant's Name" : "WONG CHOK YOONG",
+      "FIMM Consultant Code" : "P065020411",
+      "Life Planner Code" : "45148",
+      "Contact No" : "012-6888803"
+    },
+    "For Office Use" : {
+      "Date & Time Recieved": "",
+      "Verified by & Date" : ""
+    }
+  },
+  "PRS Client Consultant FORM" : {
+    "Full Name" : "TAN HUEY KEAIN",
+    "NRIC NO / Passport No" : "681212-05-5588",
+    "Vulnerable Client Assessment" : {
+      "Disclosure by Client": "None of the above",
+      "Assessment by PRS Consultant" : "Non-Vulnerable Client"
+    },
+    "For Vulnerable Client Only" : {
+      "I hereby Confirm that the information provided by me in this form is true and correct" : false,
+      "I will bring a companion with me for my vulnerability assessment purposes" : false
+    },
+    "Understanding Your Needs And Risk Profile" : {
+      "My age is" : "55 and above",
+      "My household Income" : "RM200,001 - RM300,000",
+      "I am a client who is" : "Aggressive - Able to tolerate high risk",
+      "I have investment in" : "Growth stocks/funds",
+      "My Investment objective is to achieve" : "Capital Growth",
+      "My Investment duration period is" : "5 to 10 years",
+      "Risk Tpye" : "Aggressive",
+      "Risk Scoring" : "22 and above"
+    },
+    "Acknowledgment for Client Only" : {
+      "I have decided to invest in fund(s) that align with my risk scoring recommendation" : false,
+      "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation" : true,
+      "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'" : false
+    },
+    "Acknowledgment for PRS Consultant Only" : {
+      "I declare that I have assessed the client's vulnerability and risk profile." : true
+    },
+    "PRS Consultant's Signature" : {
+      "Consultant's Name" : "WONG CHOK YOONG",
+      "Consultant's Code" : "P065020411",
+      "Date" : "26/03/2026"
+    }
+  },
+
+  "Payment Reciept" : {
+    "Reference ID" : "558363868M, 632853264M, 686240055M",
+    "Beneficiary name" : "APAM SDN BHD",
+    "Beneficiary Account Number" : "0018 4400 00",
+    "Receiving Bank" : "DEUTSCHE BANK (MSIA) BERHAD",
+    "Receipt Reference" : "681212055588",
+    "Payment Details" : "TAN HUEY KEAIN",
+    "Amount": "RM 30,000.00, RM 30,000.00, RM 30,000.00"
+  },
+
+  
+
+  "NOMINATION FORM" : {
+    "Member Information" : {
+      "Name" : "",
+      "PPA Account No" : "",
+      "Mobile No" : "",
+      "Email-Address" : ""
+    },
+    "Information of Nomination" : {
+      "NRIC NO" : "",
+      "Information of Nominee" : {
+        "Name": "",
+        "NRIC No" : ""
+      },
+      "Contact Details" : {
+        "Mobile No" : "",
+        "Email": ""
+      },
+      "Percent" : 0
+    },
+    "Declaration" : {
+      "Signature of the PRS Member" : "",
+      "Date" : "25/03/2026"
+    },
+    "Witness Attestation" : {
+      "Full Name" : "",
+      "Date" : "",
+      "Mobile No" : "",
+      "NRIC" : "",
+      "Full Address" : ""
+    },
+    "For PRS Consultant Use": {
+      "Submission By" : "PRS Consultant",
+      "Consultant Code" : "",
+      "Consultant Name" : "",
+      "Consultant NRIC" : "",
+      "Consultant H/P No" : "",
+      "Branch Name & Code" : "",
+      "Date" : ""
+    },
+    "For PRS Provider Use" : {
+      "Recieved From" : "",
+      "Checked by" : {
+        "Staff Name" : "",
+        "PRS Provider" : "",
+        "Signature" : "",
+        "Date" : "",
+        "Branch Name" : "",
+        "Checklist" : ""
+      }
+    },
+    "For PPA use Only" : {
+      "Recieved From" : "",
+      "Status" : "",
+      "Check & Processed By" : {
+        "Staff name" : "",
+        "Date" : "",
+        "Time" : ""
+      }
+    }
+  },
+
+  "Government Identity Proof" : {
+    "Name" : "",
+    "NRIC No" : "",
+    "Address" : "",
+    "Citizenship" : "",
+    "Gender" : ""
+  }
+}

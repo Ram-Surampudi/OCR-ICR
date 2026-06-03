@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "SEE PEIK CHOON",
+        "Salutation": "Ms.",
+        "NRIC No. (Malaysia)": "671129-08-5998",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "",
+        "Date of Birth": "29/11/1967",
+        "Gender": "Female",
+        "Place of Birth": "PERAK",
+        "Age": "58",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "LIM SAY YAT",
+        "Source Of Fund": "Salary / Business income",
+        "Source Of Wealth": "Business or trade income",
+        "Are you residing outside Malaysia": "",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Self-employed",
+        "Occupation": "PROPRIETOR",
+        "Name of Employer/Business": "PASAR MINI CHO CHIN",
+        "Office of Employer/Business": "Malaysia",
+        "Nature of Business": "SUNDARY SHOP",
+        "Household Income": "RM15,001-RM20,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "37-38 JALAN BESAR S.PG AMPAT",
+        "Postcode": "34400",
+        "City": "SEMANGGOL",
+        "State": "PERAK",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0175139063",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "lmccst38@gmail.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 76000,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 0
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "PUBLIC BANK",
+            "Ref No.": "0349-010-351836-000006",
+            "Amount(RM)": 76000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "SEE PEIK CHOON",
+        "Date(DD/MM/YYYY)": "29/12/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "KHOR PIAK HONG",
+            "FIMM Consultant Code": "P-065-0-00037",
+            "Life Planner Code": "42630",
+            "Contact No": "0135076074"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "26 DEC 2025 3:20 PM",
+            "Verified by & Date": "MICHELLE OOI 26 DEC 2025"
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "SEE PEIK CHOON",
+        "NRIC NO / Passport No": "671129-08-5998",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "55 and above",
+            "My household Income": "RM15,001 - RM20,000",
+            "I am a client who is": "Moderate - Able to tolerate some risks",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth and income",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": false,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": true,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "KHOR PIAK HONG",
+            "Consultant's Code": "P-065-0-00037",
+            "Date": "29/12/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "7222 TAIPING 14:31:36",
+        "Beneficiary name": "APAM SDN BHD",
+        "Beneficiary Account Number": "0016440000",
+        "Receiving Bank": "PUBLIC BANK BERHAD",
+        "Receipt Reference": "BBTAL 21C 35183679",
+        "Payment Details": "SEE PEIK CHOON / APAM SDN BHD / TAIPING",
+        "Amount": "76,000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "SEE PEIK CHOON",
+        "NRIC No": "671129-08-5998",
+        "Address": "37-38 SIMPANG EMPAT 34400 SEMANGGOL PERAK",
+        "Citizenship": "WARGANEGARA",
+        "Gender": "PEREMPUAN"
+    }
+}

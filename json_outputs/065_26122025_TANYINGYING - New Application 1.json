@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA960320105222",
+    "PPA Member": "Existing",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "TAN YING YING",
+        "Salutation": "Ms.",
+        "NRIC No. (Malaysia)": "960320105222",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "MALAYSIA",
+        "Date of Birth": "20/03/1996",
+        "Gender": "Female",
+        "Place of Birth": "KLANG",
+        "Age": "29",
+        "Marital": "Single",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "LIM SU CHAN",
+        "Source Of Fund": "Personal savings",
+        "Source Of Wealth": "Salary or commission from current and/or past employment",
+        "Are you residing outside Malaysia": "No",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Employed",
+        "Occupation": "PHYSIOTHERAPIST",
+        "Name of Employer/Business": "VIP PHYSIO",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Professional Service Provider",
+        "Household Income": "RM5,001-RM8,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "LOT 136 JALAN BUKIT ROBINSON, IJOK, BATANG BERJUNTAI, SELANGOR",
+        "Postcode": "45620",
+        "City": "IJOK",
+        "State": "SELANGOR",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "01776088776",
+            "Home": "0333791233",
+            "Office": ""
+        },
+        "Email Address": "TYYANINGING20@GMAIL.COM"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection option",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 250.0,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 0
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "",
+            "Ref No.": "",
+            "Amount(RM)": 0
+        },
+        "Direct Debit": {
+            "Direct Debit": "Monthly",
+            "Deduction Date": "12th",
+            "Payer Bank": "MAYBANK",
+            "Account No": "167133366046",
+            "Amount(RM)": "250.00"
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "Yes",
+        "Payor / Contributor Details": {
+            "Name of Payor": "",
+            "NRIC / Passport Number": "",
+            "Date of Birth": "",
+            "Gender": "",
+            "Nationality": "",
+            "Occupation": "",
+            "Contact No": "",
+            "E-mail Address": "",
+            "Payor / Contributor Correspondence Address": "",
+            "Relationship with Payor": "",
+            "Source of Fund": "",
+            "Source of Wealth": "",
+            "I, being the unit holder, hereby confirm that": false,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "Tan Ying Ying",
+        "Date(DD/MM/YYYY)": "24/10/2025",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "LIM SENG WENG",
+            "FIMM Consultant Code": "F01029578",
+            "Life Planner Code": "L9834",
+            "Contact No": "0123925565"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "TAN YING YING",
+        "NRIC NO / Passport No": "960320105222",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "None of the above",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "Below 45",
+            "My household Income": "RM50,001-RM100,000",
+            "I am a client who is": "Moderate – Able to tolerate some risks",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": true,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": false,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "LIM SENG WENG",
+            "Consultant's Code": "F01029578",
+            "Date": "24/10/2025"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "",
+        "Beneficiary name": "",
+        "Beneficiary Account Number": "",
+        "Receiving Bank": "",
+        "Receipt Reference": "",
+        "Payment Details": "",
+        "Amount": ""
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "TAN YING YING",
+            "PPA Account No": "PPA960320105222",
+            "Mobile No": "01776088776",
+            "Email-Address": "TYYANINGING20@GMAIL.COM"
+        },
+        "Information of Nomination": {
+            "NRIC NO": "960320105222",
+            "Information of Nominee": {
+                "Name": "TAN MEI HUI; TAN MEI EN; TAN MEI THENG; TAN YING LAN",
+                "NRIC No": "870101565120; 901105146949; 920917145424; 950505105568"
+            },
+            "Contact Details": {
+                "Mobile No": "0123500031; 0163400078; 0129443500; 0183538360",
+                "Email": "TAMTAN1001@GMAIL.COM; TANMEIEN0511@GMAIL.COM; TMTHENG@GMAIL.COM; TYINGLAN95@GMAIL.COM"
+            },
+            "Percent": 100
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "Tan Ying Ying",
+            "Date": "24/10/2025"
+        },
+        "Witness Attestation": {
+            "Full Name": "TAN WEI JIAN",
+            "Date": "24/10/2025",
+            "Mobile No": "0176757454",
+            "NRIC": "980131106793",
+            "Full Address": "LOT 136, JALAN BUKIT ROBINSON, IJOK 45620, BATANG BERJUNTAI, SELANGOR"
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "PRS Consultant",
+            "Consultant Code": "F01029578",
+            "Consultant Name": "LIM SENG WENG",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "0123925565",
+            "Branch Name & Code": "KLANG / L9834",
+            "Date": "24/10/2025"
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "TAN YING YING",
+        "NRIC No": "960320105222",
+        "Address": "LOT 136 JALAN BUKIT ROBINSON, IJOK, 45620 BATANG BERJUNTAI, SELANGOR",
+        "Citizenship": "MALAYSIAN",
+        "Gender": "Female"
+    }
+}

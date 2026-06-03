@@ -1,0 +1,211 @@
+{
+  "file1": "070-Branche 26032026 - Withdrawal 2",
+  "file2": "070-Branche 26032026 - Withdrawal 2",
+  "match_percentage": 73.33333333333333,
+  "matched_count": 22,
+  "total_fields": 30,
+  "matched": [
+    {
+      "field": "Name",
+      "chat-gpt_value": "MOHD HAFIZA BIN ISMAIL",
+      "original_value": "MOHD HAFIZA BIN ISMAIL",
+      "score": 100
+    },
+    {
+      "field": "PPA No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Master Acc No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NRIC No",
+      "chat-gpt_value": "710324-06-5385",
+      "original_value": "710324065385",
+      "score": 100
+    },
+    {
+      "field": "Passport",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Country of Issue",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Office/Home No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Income Tax No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Agent Name",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Agent Contact No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Please state purpose of withdrawal if the withdrawal amount equal or exceeding RM200,000 or 200,000 units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Growth Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Growth Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Moderate Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Moderate Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Conservative Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Conservative Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Global Islamic Growth Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Global Islamic Growth Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM- Dynamic Asia Ex-Japan Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM- Dynamic Asia Ex-Japan Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "TOTAL",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    }
+  ],
+  "mismatched": [
+    {
+      "field": "H/P No",
+      "chat-gpt_value": "013-4211535",
+      "original_value": "018-2421575",
+      "score": 70.0
+    },
+    {
+      "field": "Email Address",
+      "chat-gpt_value": "hafiza.binismail60@gmail.com",
+      "original_value": "hafizaism690@gmail.com",
+      "score": 84.44
+    },
+    {
+      "field": "I would like to withdraw my contribution on the following basis",
+      "chat-gpt_value": [
+        "Permanent departure from Malaysia"
+      ],
+      "original_value": "Retirement withdrawal - upon reaching age 55.",
+      "score": 41.79
+    },
+    {
+      "field": "AIA PAM - Islamic Moderate Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "0",
+      "score": 0.0
+    },
+    {
+      "field": "AIA PAM - Islamic Moderate Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "0",
+      "score": 0.0
+    },
+    {
+      "field": "Bank",
+      "chat-gpt_value": "MAYBANK (MBB)",
+      "original_value": "MBB",
+      "score": 46.15
+    },
+    {
+      "field": "ACCOUNT NO",
+      "chat-gpt_value": "1133160160833",
+      "original_value": "112316014433",
+      "score": 72.0
+    },
+    {
+      "field": "CHECKLIST FOR WITHDRAWAL",
+      "chat-gpt_value": {
+        "1 CHECK AVAILABILITY PPA ACCOUNT": {
+          "1.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+          "1.2": "CHECK SERVICE PROVIDER'S PORTAL FOR DETAILS OF CONTRIBUTION"
+        },
+        "2 A WITHDRAWAL FORM": {
+          "2.1": "CHECK PPA WEBSITE IN CASE APPLICANT HAS AN EXISTING PPA ACCOUNT NO",
+          "2.2": "CUSTOMER FILL UP THE PPA ACCOUNT NUMBER IF THERE IS ONE",
+          "2.3": "COOLING OFF IS NOT ALLOWED IF THE APPLICANT IS A STAFF OF A PRS PROVIDER",
+          "2.4": "STAFF FILL UP THE BRANCH REF NUMBER IN THE FORM"
+        },
+        "3 CUSTOMER'S DETAILS (KNOW YOUR CUSTOMER)": {
+          "3.1": "CHECK CUSTOMER'S IDENTITY AND MAKE COPY OF HIS IDENTITY CARD",
+          "3.2": "INFORM THE PRS CONSULTANT BY GIVING A COPY OF THE ACKNOWLEDGEMENT FORM, IF THE CUSTOMER WALKED IN DIRECTLY"
+        },
+        "4 ACKNOWLEDGEMENT": {
+          "4.1": "ACKNOWLEDGE RECEIPT IN THE WITHDRAWAL FORM"
+        }
+      },
+      "original_value": "",
+      "score": 0.0
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "file1": "070-Branche 26032026 - Withdrawal 1",
+  "file2": "070-Branche 26032026 - Withdrawal 1",
+  "match_percentage": 90.32258064516128,
+  "matched_count": 28,
+  "total_fields": 31,
+  "matched": [
+    {
+      "field": "Name",
+      "chat-gpt_value": "WONG CHOK YOONG",
+      "original_value": "WONG CHOK YOONG",
+      "score": 100
+    },
+    {
+      "field": "PPA No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Master Acc No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "NRIC No",
+      "chat-gpt_value": "680115-10-5219",
+      "original_value": "680115-10-5219",
+      "score": 100
+    },
+    {
+      "field": "Passport",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Country of Issue",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "H/P No",
+      "chat-gpt_value": "012-6888803",
+      "original_value": "012-6888803",
+      "score": 100
+    },
+    {
+      "field": "Office/Home No",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Agent Name",
+      "chat-gpt_value": "WONG CHO YOONG",
+      "original_value": "NONG CHOK YOONG",
+      "score": 88.0
+    },
+    {
+      "field": "Agent Contact No",
+      "chat-gpt_value": "012-6888803",
+      "original_value": "012-6888803",
+      "score": 100
+    },
+    {
+      "field": "Please state purpose of withdrawal if the withdrawal amount equal or exceeding RM200,000 or 200,000 units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Growth Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Growth Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Moderate Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Moderate Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Conservative Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Conservative Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Islamic Moderate Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Islamic Moderate Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Global Islamic Growth Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM - Global Islamic Growth Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM- Dynamic Asia Ex-Japan Fund.RM",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "AIA PAM- Dynamic Asia Ex-Japan Fund.Units",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "TOTAL",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "Bank",
+      "chat-gpt_value": "MAYBANK",
+      "original_value": "MAYBANK",
+      "score": 100
+    },
+    {
+      "field": "ACCOUNT NO",
+      "chat-gpt_value": "112370011961",
+      "original_value": "112370011961",
+      "score": 100
+    },
+    {
+      "field": "Name of beneficiary",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    },
+    {
+      "field": "CHECKLIST FOR WITHDRAWAL",
+      "chat-gpt_value": "",
+      "original_value": "",
+      "score": 100
+    }
+  ],
+  "mismatched": [
+    {
+      "field": "Income Tax No",
+      "chat-gpt_value": "IG 0876242528080",
+      "original_value": "1G03762428080",
+      "score": 78.57
+    },
+    {
+      "field": "Email Address",
+      "chat-gpt_value": "wongyoong24@yahoo.com",
+      "original_value": "cywong23@yahoo.com",
+      "score": 74.29
+    },
+    {
+      "field": "I would like to withdraw my contribution on the following basis",
+      "chat-gpt_value": "Permanent Departure from Malaysia",
+      "original_value": "Retirement withdrawal - upon reaching the retirement age of 55.",
+      "score": 36.59
+    }
+  ]
+}

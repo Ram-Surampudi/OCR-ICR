@@ -1,0 +1,254 @@
+{
+    "Form Type": "PRIVATE RETIREMENT SCHEME (PRS) ACCOUNT OPENING FORM",
+    "PPA ACCOUNT NO": "PPA480403015094",
+    "PPA Member": "New",
+    "Channel": "PRS Consultant (Provider)",
+    "Master A/C No": "",
+    "PARTICULARS OF APPLICANT": {
+        "Full Name": "LIM SEOK HONG",
+        "Salutation": "Mr",
+        "NRIC No. (Malaysia)": "480403-01-5094",
+        "Passport No. (Foreigner)": "",
+        "Country Of Issue": "",
+        "Date of Birth": "03/04/1948",
+        "Gender": "Male",
+        "Place of Birth": "JOHOR",
+        "Age": "75",
+        "Marital": "Married",
+        "Race": "Chinese",
+        "Nationality": "Malaysian",
+        "Mother's Maiden Name": "TAN",
+        "Source Of Fund": "Personal savings",
+        "Source Of Wealth": "Savings from past employment or Business",
+        "Are you residing outside Malaysia": "No",
+        "If yes, what reason(s) have provided for investing in Malaysia": "",
+        "Employment Status": "Employed",
+        "Occupation": "RETIREE",
+        "Name of Employer/Business": "",
+        "Office of Employer/Business": "In Malaysia",
+        "Nature of Business": "Others - RETIREE",
+        "Household Income": "RM3,001-RM5,000"
+    },
+    "Correspondence Address and Contact Detalis": {
+        "Correspondence Address": "NO 472 LORONG S2 A9/11 GREEN STREET HOMES SEREMBAN 2",
+        "Postcode": "70300",
+        "City": "SEREMBAN",
+        "State": "NEGERI SEMBILAN",
+        "Country": "MALAYSIA",
+        "Tel": {
+            "Mobile": "0126630279",
+            "Home": "",
+            "Office": ""
+        },
+        "Email Address": "lcywong23@yahoo.com"
+    },
+    "Current Residence Address": {
+        "Residence Address": "",
+        "Postcode": "",
+        "City": "",
+        "State": "",
+        "Country": ""
+    },
+    "Contribution Details": {
+        "Transaction Type": "New",
+        "Contribution Type": "Individual",
+        "Fund Allocation": "Self-selection option",
+        "Fund Name - Amount": {
+            "AIA PAM - GROWTH FUND": 200000,
+            "AIA PAM - MODERATE FUND": 0,
+            "AIA PAM - CONSERVATIVE FUND": 0,
+            "AIA PAM - ISLAMIC MODERATE FUND": 0,
+            "AIA PAM - GLOBAL ISLAMIC GROWTH FUND": 0,
+            "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND": 0,
+            "AIA PAM - DIVIDEND INCOME FUND": 230000
+        }
+    },
+    "Payment Mode / Method": {
+        "Cheque / Bank Draft": {
+            "Payer Bank": "",
+            "Cheque No.": "",
+            "Amount(RM)": ""
+        },
+        "Telegraphic / Internet Banking Transfer": {
+            "Payer Bank": "BANK RAKYAT",
+            "Ref No.": "00392 56021",
+            "Amount(RM)": 430000
+        },
+        "Direct Debit": {
+            "Direct Debit": "",
+            "Deduction Date": "",
+            "Payer Bank": "",
+            "Account No": "",
+            "Amount(RM)": ""
+        },
+        "Transfer in Form": {
+            "Provider's Name": "",
+            "Amount (RM) ": ""
+        }
+    },
+    "PRS Customer DUE DILIGENCE": {
+        "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?": "No",
+        "Payor / Contributor Details": {
+            "Name of Payor": "TAN HUEY KEAIN",
+            "NRIC / Passport Number": "681212-05-5588",
+            "Date of Birth": "12/12/1968",
+            "Gender": "Female",
+            "Nationality": "MALAYSIA",
+            "Occupation": "AGENT",
+            "Contact No": "012-6630279",
+            "E-mail Address": "lcywong23@yahoo.com",
+            "Payor / Contributor Correspondence Address": "472 JLN S2A 11 GREEN STREET HOMES SEREMBAN 2, 70300 SEREMBAN N. SEMBILAN",
+            "Relationship with Payor": "Children",
+            "Source of Fund": "Personal savings",
+            "Source of Wealth": "Savings from past employment or Business",
+            "I, being the unit holder, hereby confirm that": true,
+            "Applicable for FOREIGN NATION ONLY": {
+                "Residing outside Malaysia": "No",
+                "If yes, what reason(s) has / have been provided for investing in Malaysia": ""
+            }
+        }
+    },
+    "Foreign Account Tax Compliance ACT Declaration": {
+        "US Person Declaration": {
+            "Are you a US Citizen": "No",
+            "Did you hold a US Permanent Resident Card (Green Card)": "No",
+            "Are you a US Resident": "No",
+            "US Person": false,
+            "Non Us Person": true
+        },
+        "US Person Change of Circumstances": {
+            "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax": true
+        },
+        "FATCA Data Privacy Waiver": {
+            "APAM and its affiliates": true
+        }
+    },
+    "Common Reporting Standards - SELF Certification FORM": {
+        "Do you have any tax residency in country(ies) other than Malaysia": "No"
+    },
+    "Declaration and Signature": {
+        "Name (as per NRIC / Passport)": "LIM SEOK HONG",
+        "Date(DD/MM/YYYY)": "25/03/2026",
+        "PRS CONSULTANT USE": {
+            "Counsultant's Name": "WONG CHOK YOONG",
+            "FIMM Consultant Code": "P05020411",
+            "Life Planner Code": "KSTGP",
+            "Contact No": "012-6888833"
+        },
+        "For Office Use": {
+            "Date & Time Recieved": "",
+            "Verified by & Date": ""
+        }
+    },
+    "PRS Client Consultant FORM": {
+        "Full Name": "LIM SEOK HONG",
+        "NRIC NO / Passport No": "480403-01-5094",
+        "Vulnerable Client Assessment": {
+            "Disclosure by Client": "",
+            "Assessment by PRS Consultant": "Non-vulnerable Client"
+        },
+        "For Vulnerable Client Only": {
+            "I hereby Confirm that the information provided by me in this form is true and correct": false,
+            "I will bring a companion with me for my vulnerability assessment purposes": false
+        },
+        "Understanding Your Needs And Risk Profile": {
+            "My age is": "55 and above",
+            "My household Income": "RM3,001 - RM5,000",
+            "I am a client who is": "Aggressive – Able to tolerate high risk",
+            "I have investment in": "Growth stocks/funds",
+            "My Investment objective is to achieve": "Capital growth",
+            "My Investment duration period is": "More than 10 years",
+            "Risk Tpye": "Aggressive",
+            "Risk Scoring": "22 and above"
+        },
+        "Acknowledgment for Client Only": {
+            "I have decided to invest in fund(s) that align with my risk scoring recommendation": false,
+            "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation": true,
+            "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'": false
+        },
+        "Acknowledgment for PRS Consultant Only": {
+            "I declare that I have assessed the client's vulnerability and risk profile.": true
+        },
+        "PRS Consultant's Signature": {
+            "Consultant's Name": "WONG CHOK YOONG",
+            "Consultant's Code": "P05020411",
+            "Date": "25/03/2026"
+        }
+    },
+    "Payment Reciept": {
+        "Reference ID": "",
+        "Beneficiary name": "LIM SEOK HONG",
+        "Beneficiary Account Number": "0018440000",
+        "Receiving Bank": "DEUTSCHE BANK",
+        "Receipt Reference": "00392 56021",
+        "Payment Details": "430,000.00 outward IBG issuance",
+        "Amount": "430000.00"
+    },
+    "NOMINATION FORM": {
+        "Member Information": {
+            "Name": "",
+            "PPA Account No": "",
+            "Mobile No": "",
+            "Email-Address": ""
+        },
+        "Information of Nomination": {
+            "NRIC NO": "",
+            "Information of Nominee": {
+                "Name": "",
+                "NRIC No": ""
+            },
+            "Contact Details": {
+                "Mobile No": "",
+                "Email": ""
+            },
+            "Percent": 0
+        },
+        "Declaration": {
+            "Signature of the PRS Member": "",
+            "Date": ""
+        },
+        "Witness Attestation": {
+            "Full Name": "",
+            "Date": "",
+            "Mobile No": "",
+            "NRIC": "",
+            "Full Address": ""
+        },
+        "For PRS Consultant Use": {
+            "Submission By": "",
+            "Consultant Code": "",
+            "Consultant Name": "",
+            "Consultant NRIC": "",
+            "Consultant H/P No": "",
+            "Branch Name & Code": "",
+            "Date": ""
+        },
+        "For PRS Provider Use": {
+            "Recieved From": "",
+            "Checked by": {
+                "Staff Name": "",
+                "PRS Provider": "",
+                "Signature": "",
+                "Date": "",
+                "Branch Name": "",
+                "Checklist": ""
+            }
+        },
+        "For PPA use Only": {
+            "Recieved From": "",
+            "Status": "",
+            "Check & Processed By": {
+                "Staff name": "",
+                "Date": "",
+                "Time": ""
+            }
+        }
+    },
+    "Government Identity Proof": {
+        "Name": "TAN HUEY KEAIN",
+        "NRIC No": "681212-05-5588",
+        "Address": "472 JALAN S2A 11, GREEN STREET HOMES 2, SEREMBAN 2, 70300 SEREMBAN, NEGERI SEMBILAN",
+        "Citizenship": "WARGANEGARA",
+        "Gender": "PEREMPUAN"
+    }
+}

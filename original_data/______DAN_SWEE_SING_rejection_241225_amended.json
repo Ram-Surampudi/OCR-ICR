@@ -1,0 +1,266 @@
+{
+  "Form Type" : "ACCOUNT OPENING FORM",
+  "PPA ACCOUNT NO" : "",
+  "PPA Member" : "New",
+  "Channel" : "PRS Consultant(Provider)",
+  "Master A/C No" : "",
+  "PARTICULARS OF APPLICANT" : {
+    "Full Name": "DAN SWEE SING",
+    "Salutation": "Ms",
+    "NRIC No. (Malaysia)": "720131-01-5532",
+    "Passport No. (Foreigner)": "",
+    "Country Of Issue": "",
+    "Date of Birth": "31/01/1972",
+    "Gender": "Female",
+    "Place of Birth": "JOHOR",
+    "Age": "53",
+    "Marital": "Married",
+    "Race": "Chinese",
+    "Nationality": "Malaysian",
+    "Mother's Maiden Name": "HENG SIEW HENG",
+    "Source Of Fund": "Salary / Business Income",
+    "Source Of Wealth": "Salary or commission from current and / or past employment",
+    "Are you residing outside Malaysia": "No",
+    "If yes, what reason(s) have provided for investing in Malaysia": "",
+    "Employment Status": "Employed",
+    "Occupation": "CUSTOMER ANALYST",
+    "Name of Employer/Business": "AIA BHD",
+    "Office of Employer/Business": "In Malaysia",
+    "Nature of Business": "Banking & Finance Services",
+    "Household Income": "RM100,001 - RM200,000"
+  },
+
+  "Correspondence Address and Contact Detalis" : {
+    "Correspondence Address": "21 JALAN INDAH 10/9 TAMAN BUKT INDAH",
+    "Postcode": "81200",
+    "City": "JOHOR BAHRU",
+    "State": "JOHOR",
+    "Country": "MALAYSIA",
+    "Tel": {
+      "Mobile": "0127103122",
+      "Home": "",
+      "Office": ""
+    },
+    "Email Address": "sweesingdan@yahoo.com"
+  },
+
+  "Current Residence Address": {
+    "Residence Address" : "",
+    "Postcode" : "",
+    "City" : "",
+    "State" : "",
+    "Country" : ""
+  },
+
+  "Contribution Details" : {
+    "Transaction Type" : "New",
+    "Contribution Type" : "Individual",
+    "Fund Allocation" : "Default option according to age",
+    "Fund Name - Amount" : {
+      "AIA PAM - GROWTH FUND" : 0,
+      "AIA PAM - MODERATE FUND" : 0,
+      "AIA PAM - CONSERVATIVE FUND" : 0,
+      "AIA PAM - ISLAMIC MODERATE FUND" : 0,
+      "AIA PAM - GLOBAL ISLAMIC GROWTH FUND" : 0,
+      "AIA PAM - DYNAMIC ASIA EX-JAPAN FUND" : 0,
+      "AIA PAM - DIVIDEND INCOME FUND" : 0
+    }
+  },
+
+  "Payment Mode / Method" : {
+    "Cheque / Bank Draft" : {
+      "Payer Bank" : "",
+      "Cheque No." : "",
+      "Amount(RM)" : ""
+    },
+    "Telegraphic / Internet Banking Transfer" : {
+      "Payer Bank" : "GXBANK",
+      "Ref No." : "1c90b1839e",
+      "Amount(RM)" : 3000
+    },
+    "Direct Debit" : {
+      "Direct Debit" : "",
+      "Deduction Date" : "",
+      "Payer Bank" : "",
+      "Account No" : "",
+      "Amount(RM)" : ""
+    },
+    "Transfer in Form" : {
+      "Provider's Name": "",
+      "Amount (RM) " : ""
+    }
+  },
+
+  "PRS Customer DUE DILIGENCE" : {
+    "If you are a Unit Holder, are you also the Payor / Contributor of the fund(s)?" : "Yes",
+    "Payor / Contributor Details" : {
+      "Name of Payor" : "",
+      "NRIC / Passport Number" : "",
+      "Date of Birth" : "",
+      "Gender" : "",
+      "Nationality" : "",
+      "Occupation" : "",
+      "Contact No" : "",
+      "E-mail Address" : "",
+      "Payor / Contributor Correspondence Address" : "",
+      "Relationship with Payor" : "",
+      "Source of Fund" : "",
+      "Source of Wealth" : "",
+      "I, being the unit holder, hereby confirm that" : false,
+      "Applicable for FOREIGN NATION ONLY" : {
+        "Residing outside Malaysia" : "",
+        "If yes, what reason(s) has / have been provided for investing in Malaysia" : ""
+      }
+    }
+  },
+
+  "Foreign Account Tax Compliance ACT Declaration" : {
+    "US Person Declaration" : {
+      "Are you a US Citizen": "No",
+      "Did you hold a US Permanent Resident Card (Green Card)": "No",
+      "Are you a US Resident": "No",
+      "US Person" : false,
+      "Non Us Person" : true
+    },
+    "US Person Change of Circumstances" : {
+      "I agree to notify APAM within thirty days of any change in my status at US Person for the purposes of US Federal Income Tax" : true
+    },
+    "FATCA Data Privacy Waiver" : {
+      "APAM and its affiliates" : true
+    }
+  },
+
+  "Common Reporting Standards - SELF Certification FORM" : {
+    "Do you have any tax residency in country(ies) other than Malaysia" : "No"
+  },
+
+  "Declaration and Signature" : {
+    "Name (as per NRIC / Passport)" : "Dan Swee Sing",
+    "Date(DD/MM/YYYY)" : "24/12/2025",
+
+    "PRS CONSULTANT USE" : {
+      "Counsultant's Name" : "AIA Staff",
+      "FIMM Consultant Code" : "",
+      "Life Planner Code" : "APR001",
+      "Contact No" : "0162173283"
+    },
+    "For Office Use" : {
+      "Date & Time Recieved": "24 DEC 2025",
+      "Verified by & Date" : "AIA PAM - 24 DEC 2025"
+    }
+  },
+  "PRS Client Consultant FORM" : {
+    "Full Name" : "DAN SWEE SING",
+    "NRIC NO / Passport No" : "720131-01-5532",
+    "Vulnerable Client Assessment" : {
+      "Disclosure by Client": "None of the above",
+      "Assessment by PRS Consultant" : "Non-Vulnerable Client"
+    },
+    "For Vulnerable Client Only" : {
+      "I hereby Confirm that the information provided by me in this form is true and correct" : false,
+      "I will bring a companion with me for my vulnerability assessment purposes" : false
+    },
+    "Understanding Your Needs And Risk Profile" : {
+      "My age is" : "45 TO 54",
+      "My household Income" : "RM100,001 - RM200,000",
+      "I am a client who is" : "Moderate - Able to tolerate some risks",
+      "I have investment in" : "I am new to investment",
+      "My Investment objective is to achieve" : "Capital Growth and income",
+      "My Investment duration period is" : "More than 5 years",
+      "Risk Tpye" : "Moderate",
+      "Risk Scoring" : "15 - 21"
+    },
+    "Acknowledgment for Client Only" : {
+      "I have decided to invest in fund(s) that align with my risk scoring recommendation" : true,
+      "I have decided to invest in fund(s) that do NOT align with my risk scoring recommendation" : false,
+      "I Decline to provide certain information required for the 'Understanding your Needs and Risk profile'" : false
+    },
+    "Acknowledgment for PRS Consultant Only" : {
+      "I declare that I have assessed the client's vulnerability and risk profile." : true
+    },
+    "PRS Consultant's Signature" : {
+      "Consultant's Name" : "SERENA NANG",
+      "Consultant's Code" : "8522385",
+      "Date" : "24/12/2025"
+    }
+  },
+
+  "Payment Reciept" : {
+    "Reference ID" : "1c90b1839e",
+    "Beneficiary name" : "APAM SDN BHD",
+    "Beneficiary Account Number" : "0018 4400 00",
+    "Receiving Bank" : "DEUTSCHE BANK (MSIA) BERHAD",
+    "Receipt Reference" : "720131015532",
+    "Payment Details" : "PRS",
+    "Amount": "RM 3,000.00"
+  },
+
+  "NOMINATION FORM" : {
+    "Member Information" : {
+      "Name" : "DAN SWEE SING",
+      "PPA Account No" : "",
+      "Mobile No" : "0127103122",
+      "Email-Address" : "sweesingdan@yahoo.com"
+    },
+    "Information of Nomination" : {
+      "NRIC NO" : "720131-01-5532",
+      "Information of Nominee" : {
+        "Name": "KEEM CHUNG YEE",
+        "NRIC No" : "720222015917"
+      },
+      "Contact Details" : {
+        "Mobile No" : "0127047116",
+        "Email": "cykee@yahoo.com"
+      },
+      "Percent" : 100
+    },
+    "Declaration" : {
+      "Signature of the PRS Member" : "",
+      "Date" : "24/12/2025"
+    },
+    "Witness Attestation" : {
+      "Full Name" : "Serena Nang",
+      "Date" : "24/12/2025",
+      "Mobile No" : "",
+      "NRIC" : "200701032667",
+      "Full Address" : "Customer Center - JOHOR BAHRU"
+    },
+    "For PRS Consultant Use": {
+      "Submission By" : "",
+      "Consultant Code" : "APR001",
+      "Consultant Name" : "",
+      "Consultant NRIC" : "",
+      "Consultant H/P No" : "",
+      "Branch Name & Code" : "",
+      "Date" : ""
+    },
+    "For PRS Provider Use" : {
+      "Recieved From" : "",
+      "Checked by" : {
+        "Staff Name" : "",
+        "PRS Provider" : "",
+        "Signature" : "",
+        "Date" : "",
+        "Branch Name" : "",
+        "Checklist" : ""
+      }
+    },
+    "For PPA use Only" : {
+      "Recieved From" : "",
+      "Status" : "",
+      "Check & Processed By" : {
+        "Staff name" : "",
+        "Date" : "",
+        "Time" : ""
+      }
+    }
+  },
+
+  "Government Identity Proof" : {
+    "Name" : "DAN SWEE SING",
+    "NRIC No" : "720131-01-5532",
+    "Address" : "NO. 21 JALAN INDAH 10/9 TAMAN BUKT INDAH 81200 JOHOR BAHRU JOHOR",
+    "Citizenship" : "Malaysian",
+    "Gender" : "Female"
+  }
+}
